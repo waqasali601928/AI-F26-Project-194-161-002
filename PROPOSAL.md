@@ -2,7 +2,7 @@
 
 ## Team
 - Muhammad Waqas — 24014119-194 (Branch: `muhammad-194`, GitHub: `https://github.com/waqasali601928`)
-- Member 002 — Roll No. `002`
+- Member 002 — Roll No. `002` (Branch `ahmad-002` , GitHub: `https://github.com/24814119-002`)
 - Member 161 — Roll No. `161`
 
 ## Idea
