@@ -1,0 +1,577 @@
+course_id,code,degree,semester,title,level,skills_required,skills_covered,seats_total,seats_taken,prereq_codes,tags,description,credit_hours
+CS101,CS101,Computer Science,1st Semester,Programming Fundamentals,Beginner,basics analysis,theory practical problem solving,60,37,,cs sem1,Programming Fundamentals for Computer Science (1st Semester),3
+CS102,CS102,Computer Science,1st Semester,Discrete Structures,Beginner,basics analysis,theory practical problem solving,60,39,,cs sem1,Discrete Structures for Computer Science (1st Semester),3
+CS103,CS103,Computer Science,1st Semester,Digital Logic,Beginner,basics analysis,theory practical problem solving,60,41,,cs sem1,Digital Logic for Computer Science (1st Semester),3
+CS104,CS104,Computer Science,1st Semester,Calculus & Geometry,Beginner,basics analysis,theory practical problem solving,60,43,,cs sem1,Calculus & Geometry for Computer Science (1st Semester),3
+CS105,CS105,Computer Science,1st Semester,Intro to Computing,Beginner,basics analysis,theory practical problem solving,60,45,,cs sem1,Intro to Computing for Computer Science (1st Semester),3
+CS106,CS106,Computer Science,1st Semester,Communication Skills,Beginner,basics analysis,theory practical problem solving,60,47,,cs sem1,Communication Skills for Computer Science (1st Semester),3
+CS107,CS107,Computer Science,1st Semester,Linear Algebra,Beginner,basics analysis,theory practical problem solving,60,49,,cs sem1,Linear Algebra for Computer Science (1st Semester),3
+CS108,CS108,Computer Science,1st Semester,Applied Physics,Beginner,basics analysis,theory practical problem solving,60,36,,cs sem1,Applied Physics for Computer Science (1st Semester),4
+CS201,CS201,Computer Science,2nd Semester,Object Oriented Programming,Beginner,basics analysis,theory practical problem solving,60,37,CS101,cs sem2,Object Oriented Programming for Computer Science (2nd Semester),3
+CS202,CS202,Computer Science,2nd Semester,Data Structures,Beginner,basics analysis,theory practical problem solving,60,39,CS102,cs sem2,Data Structures for Computer Science (2nd Semester),3
+CS203,CS203,Computer Science,2nd Semester,Computer Organization,Beginner,basics analysis,theory practical problem solving,60,41,,cs sem2,Computer Organization for Computer Science (2nd Semester),3
+CS204,CS204,Computer Science,2nd Semester,Probability & Stats,Beginner,basics analysis,theory practical problem solving,60,43,,cs sem2,Probability & Stats for Computer Science (2nd Semester),3
+CS205,CS205,Computer Science,2nd Semester,Database Systems,Beginner,basics analysis,theory practical problem solving,60,45,,cs sem2,Database Systems for Computer Science (2nd Semester),3
+CS206,CS206,Computer Science,2nd Semester,Software Engineering,Beginner,basics analysis,theory practical problem solving,60,47,,cs sem2,Software Engineering for Computer Science (2nd Semester),3
+CS207,CS207,Computer Science,2nd Semester,Operating Systems,Beginner,basics analysis,theory practical problem solving,60,49,,cs sem2,Operating Systems for Computer Science (2nd Semester),3
+CS208,CS208,Computer Science,2nd Semester,Computer Networks,Beginner,basics analysis,theory practical problem solving,60,36,,cs sem2,Computer Networks for Computer Science (2nd Semester),4
+CS301,CS301,Computer Science,3rd Semester,Design & Analysis of Algorithms,Intermediate,basics analysis,theory practical problem solving,60,37,CS201,cs sem3,Design & Analysis of Algorithms for Computer Science (3rd Semester),3
+CS302,CS302,Computer Science,3rd Semester,Theory of Automata,Intermediate,basics analysis,theory practical problem solving,60,39,CS202,cs sem3,Theory of Automata for Computer Science (3rd Semester),3
+CS303,CS303,Computer Science,3rd Semester,Web Technologies,Intermediate,basics analysis,theory practical problem solving,60,41,,cs sem3,Web Technologies for Computer Science (3rd Semester),3
+CS304,CS304,Computer Science,3rd Semester,Human Computer Interaction,Intermediate,basics analysis,theory practical problem solving,60,43,,cs sem3,Human Computer Interaction for Computer Science (3rd Semester),3
+CS305,CS305,Computer Science,3rd Semester,Artificial Intelligence,Intermediate,basics analysis,theory practical problem solving,60,45,,cs sem3,Artificial Intelligence for Computer Science (3rd Semester),3
+CS306,CS306,Computer Science,3rd Semester,Information Security,Intermediate,basics analysis,theory practical problem solving,60,47,,cs sem3,Information Security for Computer Science (3rd Semester),3
+CS307,CS307,Computer Science,3rd Semester,Compiler Construction,Intermediate,basics analysis,theory practical problem solving,60,49,,cs sem3,Compiler Construction for Computer Science (3rd Semester),3
+CS308,CS308,Computer Science,3rd Semester,Parallel Computing,Intermediate,basics analysis,theory practical problem solving,60,36,,cs sem3,Parallel Computing for Computer Science (3rd Semester),4
+CS401,CS401,Computer Science,4th Semester,Machine Learning,Intermediate,basics analysis,theory practical problem solving,60,37,CS301,cs sem4,Machine Learning for Computer Science (4th Semester),3
+CS402,CS402,Computer Science,4th Semester,Data Mining,Intermediate,basics analysis,theory practical problem solving,60,39,CS302,cs sem4,Data Mining for Computer Science (4th Semester),3
+CS403,CS403,Computer Science,4th Semester,Cloud Computing,Intermediate,basics analysis,theory practical problem solving,60,41,,cs sem4,Cloud Computing for Computer Science (4th Semester),3
+CS404,CS404,Computer Science,4th Semester,Mobile App Development,Intermediate,basics analysis,theory practical problem solving,60,43,,cs sem4,Mobile App Development for Computer Science (4th Semester),3
+CS405,CS405,Computer Science,4th Semester,Distributed Systems,Intermediate,basics analysis,theory practical problem solving,60,45,,cs sem4,Distributed Systems for Computer Science (4th Semester),3
+CS406,CS406,Computer Science,4th Semester,Deep Learning,Intermediate,basics analysis,theory practical problem solving,60,47,,cs sem4,Deep Learning for Computer Science (4th Semester),3
+CS407,CS407,Computer Science,4th Semester,Natural Language Processing,Intermediate,basics analysis,theory practical problem solving,60,49,,cs sem4,Natural Language Processing for Computer Science (4th Semester),3
+CS408,CS408,Computer Science,4th Semester,Computer Vision,Intermediate,basics analysis,theory practical problem solving,60,36,,cs sem4,Computer Vision for Computer Science (4th Semester),4
+CS501,CS501,Computer Science,5th Semester,Blockchain Fundamentals,Intermediate,basics analysis,theory practical problem solving,60,37,CS401,cs sem5,Blockchain Fundamentals for Computer Science (5th Semester),3
+CS502,CS502,Computer Science,5th Semester,DevOps Practices,Intermediate,basics analysis,theory practical problem solving,60,39,CS402,cs sem5,DevOps Practices for Computer Science (5th Semester),3
+CS503,CS503,Computer Science,5th Semester,Internet of Things,Intermediate,basics analysis,theory practical problem solving,60,41,,cs sem5,Internet of Things for Computer Science (5th Semester),3
+CS504,CS504,Computer Science,5th Semester,Big Data Analytics,Intermediate,basics analysis,theory practical problem solving,60,43,,cs sem5,Big Data Analytics for Computer Science (5th Semester),3
+CS505,CS505,Computer Science,5th Semester,Embedded Systems,Intermediate,basics analysis,theory practical problem solving,60,45,,cs sem5,Embedded Systems for Computer Science (5th Semester),3
+CS506,CS506,Computer Science,5th Semester,Software Project Management,Intermediate,basics analysis,theory practical problem solving,60,47,,cs sem5,Software Project Management for Computer Science (5th Semester),3
+CS507,CS507,Computer Science,5th Semester,Quantum Computing Intro,Intermediate,basics analysis,theory practical problem solving,60,49,,cs sem5,Quantum Computing Intro for Computer Science (5th Semester),3
+CS508,CS508,Computer Science,5th Semester,Cyber Defense,Intermediate,basics analysis,theory practical problem solving,60,36,,cs sem5,Cyber Defense for Computer Science (5th Semester),4
+CS601,CS601,Computer Science,6th Semester,Game Development,Advanced,basics analysis,theory practical problem solving,60,37,CS501,cs sem6,Game Development for Computer Science (6th Semester),3
+CS602,CS602,Computer Science,6th Semester,Graphics & Visualization,Advanced,basics analysis,theory practical problem solving,60,39,CS502,cs sem6,Graphics & Visualization for Computer Science (6th Semester),3
+CS603,CS603,Computer Science,6th Semester,Advanced Databases,Advanced,basics analysis,theory practical problem solving,60,41,,cs sem6,Advanced Databases for Computer Science (6th Semester),3
+CS604,CS604,Computer Science,6th Semester,Network Security,Advanced,basics analysis,theory practical problem solving,60,43,,cs sem6,Network Security for Computer Science (6th Semester),3
+CS605,CS605,Computer Science,6th Semester,Microservices Architecture,Advanced,basics analysis,theory practical problem solving,60,45,,cs sem6,Microservices Architecture for Computer Science (6th Semester),3
+CS606,CS606,Computer Science,6th Semester,Ethical Hacking,Advanced,basics analysis,theory practical problem solving,60,47,,cs sem6,Ethical Hacking for Computer Science (6th Semester),3
+CS607,CS607,Computer Science,6th Semester,Edge Computing,Advanced,basics analysis,theory practical problem solving,60,49,,cs sem6,Edge Computing for Computer Science (6th Semester),3
+CS608,CS608,Computer Science,6th Semester,Research Methodology,Advanced,basics analysis,theory practical problem solving,60,36,,cs sem6,Research Methodology for Computer Science (6th Semester),4
+CS701,CS701,Computer Science,7th Semester,Reinforcement Learning,Advanced,basics analysis,theory practical problem solving,60,37,CS601,cs sem7,Reinforcement Learning for Computer Science (7th Semester),3
+CS702,CS702,Computer Science,7th Semester,MLOps & Deployment,Advanced,basics analysis,theory practical problem solving,60,39,CS602,cs sem7,MLOps & Deployment for Computer Science (7th Semester),3
+CS703,CS703,Computer Science,7th Semester,Formal Methods,Advanced,basics analysis,theory practical problem solving,60,41,,cs sem7,Formal Methods for Computer Science (7th Semester),3
+CS704,CS704,Computer Science,7th Semester,High Performance Computing,Advanced,basics analysis,theory practical problem solving,60,43,,cs sem7,High Performance Computing for Computer Science (7th Semester),3
+CS705,CS705,Computer Science,7th Semester,Digital Forensics,Advanced,basics analysis,theory practical problem solving,60,45,,cs sem7,Digital Forensics for Computer Science (7th Semester),3
+CS706,CS706,Computer Science,7th Semester,System Administration,Advanced,basics analysis,theory practical problem solving,60,47,,cs sem7,System Administration for Computer Science (7th Semester),3
+CS707,CS707,Computer Science,7th Semester,UI/UX Engineering,Advanced,basics analysis,theory practical problem solving,60,49,,cs sem7,UI/UX Engineering for Computer Science (7th Semester),3
+CS708,CS708,Computer Science,7th Semester,Enterprise Architecture,Advanced,basics analysis,theory practical problem solving,60,36,,cs sem7,Enterprise Architecture for Computer Science (7th Semester),4
+CS801,CS801,Computer Science,8th Semester,Wireless Networks,Advanced,basics analysis,theory practical problem solving,60,37,CS701,cs sem8,Wireless Networks for Computer Science (8th Semester),3
+CS802,CS802,Computer Science,8th Semester,Bioinformatics Computing,Advanced,basics analysis,theory practical problem solving,60,39,CS702,cs sem8,Bioinformatics Computing for Computer Science (8th Semester),3
+CS803,CS803,Computer Science,8th Semester,Capstone Project I,Advanced,basics analysis,theory practical problem solving,60,41,,cs sem8,Capstone Project I for Computer Science (8th Semester),3
+CS804,CS804,Computer Science,8th Semester,Capstone Project II,Advanced,basics analysis,theory practical problem solving,60,43,,cs sem8,Capstone Project II for Computer Science (8th Semester),3
+CS805,CS805,Computer Science,8th Semester,Tech Entrepreneurship,Advanced,basics analysis,theory practical problem solving,60,45,,cs sem8,Tech Entrepreneurship for Computer Science (8th Semester),3
+CS806,CS806,Computer Science,8th Semester,Professional Ethics,Advanced,basics analysis,theory practical problem solving,60,47,,cs sem8,Professional Ethics for Computer Science (8th Semester),3
+CS807,CS807,Computer Science,8th Semester,Semantic Web,Advanced,basics analysis,theory practical problem solving,60,49,,cs sem8,Semantic Web for Computer Science (8th Semester),3
+CS808,CS808,Computer Science,8th Semester,Autonomous Systems,Advanced,basics analysis,theory practical problem solving,60,36,,cs sem8,Autonomous Systems for Computer Science (8th Semester),4
+SE101,SE101,Software Engineering,1st Semester,Software Fundamentals,Beginner,basics analysis,theory practical problem solving,60,37,,se sem1,Software Fundamentals for Software Engineering (1st Semester),3
+SE102,SE102,Software Engineering,1st Semester,Programming Basics,Beginner,basics analysis,theory practical problem solving,60,39,,se sem1,Programming Basics for Software Engineering (1st Semester),3
+SE103,SE103,Software Engineering,1st Semester,Discrete Math,Beginner,basics analysis,theory practical problem solving,60,41,,se sem1,Discrete Math for Software Engineering (1st Semester),3
+SE104,SE104,Software Engineering,1st Semester,Intro to IT,Beginner,basics analysis,theory practical problem solving,60,43,,se sem1,Intro to IT for Software Engineering (1st Semester),3
+SE105,SE105,Software Engineering,1st Semester,Technical Writing,Beginner,basics analysis,theory practical problem solving,60,45,,se sem1,Technical Writing for Software Engineering (1st Semester),3
+SE106,SE106,Software Engineering,1st Semester,Calculus I,Beginner,basics analysis,theory practical problem solving,60,47,,se sem1,Calculus I for Software Engineering (1st Semester),3
+SE107,SE107,Software Engineering,1st Semester,Digital Systems,Beginner,basics analysis,theory practical problem solving,60,49,,se sem1,Digital Systems for Software Engineering (1st Semester),3
+SE108,SE108,Software Engineering,1st Semester,English Composition,Beginner,basics analysis,theory practical problem solving,60,36,,se sem1,English Composition for Software Engineering (1st Semester),4
+SE201,SE201,Software Engineering,2nd Semester,OOP & Design,Beginner,basics analysis,theory practical problem solving,60,37,SE101,se sem2,OOP & Design for Software Engineering (2nd Semester),3
+SE202,SE202,Software Engineering,2nd Semester,Data Structures & Algos,Beginner,basics analysis,theory practical problem solving,60,39,SE102,se sem2,Data Structures & Algos for Software Engineering (2nd Semester),3
+SE203,SE203,Software Engineering,2nd Semester,Requirements Engineering,Beginner,basics analysis,theory practical problem solving,60,41,,se sem2,Requirements Engineering for Software Engineering (2nd Semester),3
+SE204,SE204,Software Engineering,2nd Semester,Database Engineering,Beginner,basics analysis,theory practical problem solving,60,43,,se sem2,Database Engineering for Software Engineering (2nd Semester),3
+SE205,SE205,Software Engineering,2nd Semester,Operating Systems,Beginner,basics analysis,theory practical problem solving,60,45,,se sem2,Operating Systems for Software Engineering (2nd Semester),3
+SE206,SE206,Software Engineering,2nd Semester,Computer Networks,Beginner,basics analysis,theory practical problem solving,60,47,,se sem2,Computer Networks for Software Engineering (2nd Semester),3
+SE207,SE207,Software Engineering,2nd Semester,Software Design & Architecture,Beginner,basics analysis,theory practical problem solving,60,49,,se sem2,Software Design & Architecture for Software Engineering (2nd Semester),3
+SE208,SE208,Software Engineering,2nd Semester,Web Engineering,Beginner,basics analysis,theory practical problem solving,60,36,,se sem2,Web Engineering for Software Engineering (2nd Semester),4
+SE301,SE301,Software Engineering,3rd Semester,Software Testing & QA,Intermediate,basics analysis,theory practical problem solving,60,37,SE201,se sem3,Software Testing & QA for Software Engineering (3rd Semester),3
+SE302,SE302,Software Engineering,3rd Semester,Human Factors in SE,Intermediate,basics analysis,theory practical problem solving,60,39,SE202,se sem3,Human Factors in SE for Software Engineering (3rd Semester),3
+SE303,SE303,Software Engineering,3rd Semester,Agile Methodologies,Intermediate,basics analysis,theory practical problem solving,60,41,,se sem3,Agile Methodologies for Software Engineering (3rd Semester),3
+SE304,SE304,Software Engineering,3rd Semester,Probability & Stats,Intermediate,basics analysis,theory practical problem solving,60,43,,se sem3,Probability & Stats for Software Engineering (3rd Semester),3
+SE305,SE305,Software Engineering,3rd Semester,Software Construction,Intermediate,basics analysis,theory practical problem solving,60,45,,se sem3,Software Construction for Software Engineering (3rd Semester),3
+SE306,SE306,Software Engineering,3rd Semester,Formal Specification,Intermediate,basics analysis,theory practical problem solving,60,47,,se sem3,Formal Specification for Software Engineering (3rd Semester),3
+SE307,SE307,Software Engineering,3rd Semester,Information Security,Intermediate,basics analysis,theory practical problem solving,60,49,,se sem3,Information Security for Software Engineering (3rd Semester),3
+SE308,SE308,Software Engineering,3rd Semester,Mobile Engineering,Intermediate,basics analysis,theory practical problem solving,60,36,,se sem3,Mobile Engineering for Software Engineering (3rd Semester),4
+SE401,SE401,Software Engineering,4th Semester,DevOps & CI/CD,Intermediate,basics analysis,theory practical problem solving,60,37,SE301,se sem4,DevOps & CI/CD for Software Engineering (4th Semester),3
+SE402,SE402,Software Engineering,4th Semester,Cloud Native Apps,Intermediate,basics analysis,theory practical problem solving,60,39,SE302,se sem4,Cloud Native Apps for Software Engineering (4th Semester),3
+SE403,SE403,Software Engineering,4th Semester,Software Project Mgmt,Intermediate,basics analysis,theory practical problem solving,60,41,,se sem4,Software Project Mgmt for Software Engineering (4th Semester),3
+SE404,SE404,Software Engineering,4th Semester,UI/UX Prototyping,Intermediate,basics analysis,theory practical problem solving,60,43,,se sem4,UI/UX Prototyping for Software Engineering (4th Semester),3
+SE405,SE405,Software Engineering,4th Semester,Software Metrics,Intermediate,basics analysis,theory practical problem solving,60,45,,se sem4,Software Metrics for Software Engineering (4th Semester),3
+SE406,SE406,Software Engineering,4th Semester,Data Engineering,Intermediate,basics analysis,theory practical problem solving,60,47,,se sem4,Data Engineering for Software Engineering (4th Semester),3
+SE407,SE407,Software Engineering,4th Semester,Applied Machine Learning,Intermediate,basics analysis,theory practical problem solving,60,49,,se sem4,Applied Machine Learning for Software Engineering (4th Semester),3
+SE408,SE408,Software Engineering,4th Semester,Microservices Design,Intermediate,basics analysis,theory practical problem solving,60,36,,se sem4,Microservices Design for Software Engineering (4th Semester),4
+SE501,SE501,Software Engineering,5th Semester,Secure Software Engineering,Intermediate,basics analysis,theory practical problem solving,60,37,SE401,se sem5,Secure Software Engineering for Software Engineering (5th Semester),3
+SE502,SE502,Software Engineering,5th Semester,API Engineering,Intermediate,basics analysis,theory practical problem solving,60,39,SE402,se sem5,API Engineering for Software Engineering (5th Semester),3
+SE503,SE503,Software Engineering,5th Semester,Performance Engineering,Intermediate,basics analysis,theory practical problem solving,60,41,,se sem5,Performance Engineering for Software Engineering (5th Semester),3
+SE504,SE504,Software Engineering,5th Semester,Distributed Computing,Intermediate,basics analysis,theory practical problem solving,60,43,,se sem5,Distributed Computing for Software Engineering (5th Semester),3
+SE505,SE505,Software Engineering,5th Semester,Release Management,Intermediate,basics analysis,theory practical problem solving,60,45,,se sem5,Release Management for Software Engineering (5th Semester),3
+SE506,SE506,Software Engineering,5th Semester,Site Reliability Eng,Intermediate,basics analysis,theory practical problem solving,60,47,,se sem5,Site Reliability Eng for Software Engineering (5th Semester),3
+SE507,SE507,Software Engineering,5th Semester,Game Software Dev,Intermediate,basics analysis,theory practical problem solving,60,49,,se sem5,Game Software Dev for Software Engineering (5th Semester),3
+SE508,SE508,Software Engineering,5th Semester,Embedded Software,Intermediate,basics analysis,theory practical problem solving,60,36,,se sem5,Embedded Software for Software Engineering (5th Semester),4
+SE601,SE601,Software Engineering,6th Semester,Software Maintenance,Advanced,basics analysis,theory practical problem solving,60,37,SE501,se sem6,Software Maintenance for Software Engineering (6th Semester),3
+SE602,SE602,Software Engineering,6th Semester,Verification & Validation,Advanced,basics analysis,theory practical problem solving,60,39,SE502,se sem6,Verification & Validation for Software Engineering (6th Semester),3
+SE603,SE603,Software Engineering,6th Semester,Design Patterns Lab,Advanced,basics analysis,theory practical problem solving,60,41,,se sem6,Design Patterns Lab for Software Engineering (6th Semester),3
+SE604,SE604,Software Engineering,6th Semester,Enterprise Software,Advanced,basics analysis,theory practical problem solving,60,43,,se sem6,Enterprise Software for Software Engineering (6th Semester),3
+SE605,SE605,Software Engineering,6th Semester,Automated Testing,Advanced,basics analysis,theory practical problem solving,60,45,,se sem6,Automated Testing for Software Engineering (6th Semester),3
+SE606,SE606,Software Engineering,6th Semester,Cloud Security,Advanced,basics analysis,theory practical problem solving,60,47,,se sem6,Cloud Security for Software Engineering (6th Semester),3
+SE607,SE607,Software Engineering,6th Semester,Product Management,Advanced,basics analysis,theory practical problem solving,60,49,,se sem6,Product Management for Software Engineering (6th Semester),3
+SE608,SE608,Software Engineering,6th Semester,Research Methods,Advanced,basics analysis,theory practical problem solving,60,36,,se sem6,Research Methods for Software Engineering (6th Semester),4
+SE701,SE701,Software Engineering,7th Semester,AI Systems Engineering,Advanced,basics analysis,theory practical problem solving,60,37,SE601,se sem7,AI Systems Engineering for Software Engineering (7th Semester),3
+SE702,SE702,Software Engineering,7th Semester,Container Orchestration,Advanced,basics analysis,theory practical problem solving,60,39,SE602,se sem7,Container Orchestration for Software Engineering (7th Semester),3
+SE703,SE703,Software Engineering,7th Semester,Domain Driven Design,Advanced,basics analysis,theory practical problem solving,60,41,,se sem7,Domain Driven Design for Software Engineering (7th Semester),3
+SE704,SE704,Software Engineering,7th Semester,Data Privacy & GDPR,Advanced,basics analysis,theory practical problem solving,60,43,,se sem7,Data Privacy & GDPR for Software Engineering (7th Semester),3
+SE705,SE705,Software Engineering,7th Semester,Accessibility Engineering,Advanced,basics analysis,theory practical problem solving,60,45,,se sem7,Accessibility Engineering for Software Engineering (7th Semester),3
+SE706,SE706,Software Engineering,7th Semester,Legacy Modernization,Advanced,basics analysis,theory practical problem solving,60,47,,se sem7,Legacy Modernization for Software Engineering (7th Semester),3
+SE707,SE707,Software Engineering,7th Semester,FinTech Software,Advanced,basics analysis,theory practical problem solving,60,49,,se sem7,FinTech Software for Software Engineering (7th Semester),3
+SE708,SE708,Software Engineering,7th Semester,HealthTech Systems,Advanced,basics analysis,theory practical problem solving,60,36,,se sem7,HealthTech Systems for Software Engineering (7th Semester),4
+SE801,SE801,Software Engineering,8th Semester,Open Source Governance,Advanced,basics analysis,theory practical problem solving,60,37,SE701,se sem8,Open Source Governance for Software Engineering (8th Semester),3
+SE802,SE802,Software Engineering,8th Semester,Technical Leadership,Advanced,basics analysis,theory practical problem solving,60,39,SE702,se sem8,Technical Leadership for Software Engineering (8th Semester),3
+SE803,SE803,Software Engineering,8th Semester,Capstone Project I,Advanced,basics analysis,theory practical problem solving,60,41,,se sem8,Capstone Project I for Software Engineering (8th Semester),3
+SE804,SE804,Software Engineering,8th Semester,Capstone Project II,Advanced,basics analysis,theory practical problem solving,60,43,,se sem8,Capstone Project II for Software Engineering (8th Semester),3
+SE805,SE805,Software Engineering,8th Semester,Software Economics,Advanced,basics analysis,theory practical problem solving,60,45,,se sem8,Software Economics for Software Engineering (8th Semester),3
+SE806,SE806,Software Engineering,8th Semester,IT Law & Ethics,Advanced,basics analysis,theory practical problem solving,60,47,,se sem8,IT Law & Ethics for Software Engineering (8th Semester),3
+SE807,SE807,Software Engineering,8th Semester,Green Software Eng,Advanced,basics analysis,theory practical problem solving,60,49,,se sem8,Green Software Eng for Software Engineering (8th Semester),3
+SE808,SE808,Software Engineering,8th Semester,Startup Engineering,Advanced,basics analysis,theory practical problem solving,60,36,,se sem8,Startup Engineering for Software Engineering (8th Semester),4
+EE101,EE101,Electrical Engineering,1st Semester,Fundamentals of Electrical Eng,Beginner,basics analysis,theory practical problem solving,60,37,,ee sem1,Fundamentals of Electrical Eng for Electrical Engineering (1st Semester),3
+EE102,EE102,Electrical Engineering,1st Semester,Applied Physics,Beginner,basics analysis,theory practical problem solving,60,39,,ee sem1,Applied Physics for Electrical Engineering (1st Semester),3
+EE103,EE103,Electrical Engineering,1st Semester,Calculus & Analytical Geom,Beginner,basics analysis,theory practical problem solving,60,41,,ee sem1,Calculus & Analytical Geom for Electrical Engineering (1st Semester),3
+EE104,EE104,Electrical Engineering,1st Semester,Workshop Practice,Beginner,basics analysis,theory practical problem solving,60,43,,ee sem1,Workshop Practice for Electrical Engineering (1st Semester),3
+EE105,EE105,Electrical Engineering,1st Semester,Engineering Drawing,Beginner,basics analysis,theory practical problem solving,60,45,,ee sem1,Engineering Drawing for Electrical Engineering (1st Semester),3
+EE106,EE106,Electrical Engineering,1st Semester,Intro to Computing,Beginner,basics analysis,theory practical problem solving,60,47,,ee sem1,Intro to Computing for Electrical Engineering (1st Semester),3
+EE107,EE107,Electrical Engineering,1st Semester,English Composition,Beginner,basics analysis,theory practical problem solving,60,49,,ee sem1,English Composition for Electrical Engineering (1st Semester),3
+EE108,EE108,Electrical Engineering,1st Semester,Linear Algebra,Beginner,basics analysis,theory practical problem solving,60,36,,ee sem1,Linear Algebra for Electrical Engineering (1st Semester),4
+EE201,EE201,Electrical Engineering,2nd Semester,Circuit Analysis I,Beginner,basics analysis,theory practical problem solving,60,37,EE101,ee sem2,Circuit Analysis I for Electrical Engineering (2nd Semester),3
+EE202,EE202,Electrical Engineering,2nd Semester,Electronic Devices,Beginner,basics analysis,theory practical problem solving,60,39,EE102,ee sem2,Electronic Devices for Electrical Engineering (2nd Semester),3
+EE203,EE203,Electrical Engineering,2nd Semester,Digital Logic Design,Beginner,basics analysis,theory practical problem solving,60,41,,ee sem2,Digital Logic Design for Electrical Engineering (2nd Semester),3
+EE204,EE204,Electrical Engineering,2nd Semester,Differential Equations,Beginner,basics analysis,theory practical problem solving,60,43,,ee sem2,Differential Equations for Electrical Engineering (2nd Semester),3
+EE205,EE205,Electrical Engineering,2nd Semester,Circuit Analysis II,Beginner,basics analysis,theory practical problem solving,60,45,,ee sem2,Circuit Analysis II for Electrical Engineering (2nd Semester),3
+EE206,EE206,Electrical Engineering,2nd Semester,Signals & Systems,Beginner,basics analysis,theory practical problem solving,60,47,,ee sem2,Signals & Systems for Electrical Engineering (2nd Semester),3
+EE207,EE207,Electrical Engineering,2nd Semester,Multivariable Calculus,Beginner,basics analysis,theory practical problem solving,60,49,,ee sem2,Multivariable Calculus for Electrical Engineering (2nd Semester),3
+EE208,EE208,Electrical Engineering,2nd Semester,Programming for Engineers,Beginner,basics analysis,theory practical problem solving,60,36,,ee sem2,Programming for Engineers for Electrical Engineering (2nd Semester),4
+EE301,EE301,Electrical Engineering,3rd Semester,Electro-Mechanical Systems,Intermediate,basics analysis,theory practical problem solving,60,37,EE201,ee sem3,Electro-Mechanical Systems for Electrical Engineering (3rd Semester),3
+EE302,EE302,Electrical Engineering,3rd Semester,Electromagnetic Theory,Intermediate,basics analysis,theory practical problem solving,60,39,EE202,ee sem3,Electromagnetic Theory for Electrical Engineering (3rd Semester),3
+EE303,EE303,Electrical Engineering,3rd Semester,Probability & Random Vars,Intermediate,basics analysis,theory practical problem solving,60,41,,ee sem3,Probability & Random Vars for Electrical Engineering (3rd Semester),3
+EE304,EE304,Electrical Engineering,3rd Semester,Analog Electronics,Intermediate,basics analysis,theory practical problem solving,60,43,,ee sem3,Analog Electronics for Electrical Engineering (3rd Semester),3
+EE305,EE305,Electrical Engineering,3rd Semester,Microprocessors & Interfacing,Intermediate,basics analysis,theory practical problem solving,60,45,,ee sem3,Microprocessors & Interfacing for Electrical Engineering (3rd Semester),3
+EE306,EE306,Electrical Engineering,3rd Semester,Instrumentation & Measurements,Intermediate,basics analysis,theory practical problem solving,60,47,,ee sem3,Instrumentation & Measurements for Electrical Engineering (3rd Semester),3
+EE307,EE307,Electrical Engineering,3rd Semester,Communication Systems,Intermediate,basics analysis,theory practical problem solving,60,49,,ee sem3,Communication Systems for Electrical Engineering (3rd Semester),3
+EE308,EE308,Electrical Engineering,3rd Semester,Numerical Analysis,Intermediate,basics analysis,theory practical problem solving,60,36,,ee sem3,Numerical Analysis for Electrical Engineering (3rd Semester),4
+EE401,EE401,Electrical Engineering,4th Semester,Power Distribution,Intermediate,basics analysis,theory practical problem solving,60,37,EE301,ee sem4,Power Distribution for Electrical Engineering (4th Semester),3
+EE402,EE402,Electrical Engineering,4th Semester,Control Systems,Intermediate,basics analysis,theory practical problem solving,60,39,EE302,ee sem4,Control Systems for Electrical Engineering (4th Semester),3
+EE403,EE403,Electrical Engineering,4th Semester,Digital Signal Processing,Intermediate,basics analysis,theory practical problem solving,60,41,,ee sem4,Digital Signal Processing for Electrical Engineering (4th Semester),3
+EE404,EE404,Electrical Engineering,4th Semester,Power Electronics,Intermediate,basics analysis,theory practical problem solving,60,43,,ee sem4,Power Electronics for Electrical Engineering (4th Semester),3
+EE405,EE405,Electrical Engineering,4th Semester,Embedded Systems Design,Intermediate,basics analysis,theory practical problem solving,60,45,,ee sem4,Embedded Systems Design for Electrical Engineering (4th Semester),3
+EE406,EE406,Electrical Engineering,4th Semester,RF & Microwave Eng,Intermediate,basics analysis,theory practical problem solving,60,47,,ee sem4,RF & Microwave Eng for Electrical Engineering (4th Semester),3
+EE407,EE407,Electrical Engineering,4th Semester,Electrical Machines I,Intermediate,basics analysis,theory practical problem solving,60,49,,ee sem4,Electrical Machines I for Electrical Engineering (4th Semester),3
+EE408,EE408,Electrical Engineering,4th Semester,Electrical Machines II,Intermediate,basics analysis,theory practical problem solving,60,36,,ee sem4,Electrical Machines II for Electrical Engineering (4th Semester),4
+EE501,EE501,Electrical Engineering,5th Semester,High Voltage Engineering,Intermediate,basics analysis,theory practical problem solving,60,37,EE401,ee sem5,High Voltage Engineering for Electrical Engineering (5th Semester),3
+EE502,EE502,Electrical Engineering,5th Semester,Renewable Energy Systems,Intermediate,basics analysis,theory practical problem solving,60,39,EE402,ee sem5,Renewable Energy Systems for Electrical Engineering (5th Semester),3
+EE503,EE503,Electrical Engineering,5th Semester,VLSI Design,Intermediate,basics analysis,theory practical problem solving,60,41,,ee sem5,VLSI Design for Electrical Engineering (5th Semester),3
+EE504,EE504,Electrical Engineering,5th Semester,Optical Communications,Intermediate,basics analysis,theory practical problem solving,60,43,,ee sem5,Optical Communications for Electrical Engineering (5th Semester),3
+EE505,EE505,Electrical Engineering,5th Semester,Wireless & Mobile Comm,Intermediate,basics analysis,theory practical problem solving,60,45,,ee sem5,Wireless & Mobile Comm for Electrical Engineering (5th Semester),3
+EE506,EE506,Electrical Engineering,5th Semester,Robotics & Automation,Intermediate,basics analysis,theory practical problem solving,60,47,,ee sem5,Robotics & Automation for Electrical Engineering (5th Semester),3
+EE507,EE507,Electrical Engineering,5th Semester,Smart Grid Technologies,Intermediate,basics analysis,theory practical problem solving,60,49,,ee sem5,Smart Grid Technologies for Electrical Engineering (5th Semester),3
+EE508,EE508,Electrical Engineering,5th Semester,PCB Design & Prototyping,Intermediate,basics analysis,theory practical problem solving,60,36,,ee sem5,PCB Design & Prototyping for Electrical Engineering (5th Semester),4
+EE601,EE601,Electrical Engineering,6th Semester,FPGA Architecture,Advanced,basics analysis,theory practical problem solving,60,37,EE501,ee sem6,FPGA Architecture for Electrical Engineering (6th Semester),3
+EE602,EE602,Electrical Engineering,6th Semester,Industrial Electronics,Advanced,basics analysis,theory practical problem solving,60,39,EE502,ee sem6,Industrial Electronics for Electrical Engineering (6th Semester),3
+EE603,EE603,Electrical Engineering,6th Semester,Antenna Engineering,Advanced,basics analysis,theory practical problem solving,60,41,,ee sem6,Antenna Engineering for Electrical Engineering (6th Semester),3
+EE604,EE604,Electrical Engineering,6th Semester,Biomedical Instrumentation,Advanced,basics analysis,theory practical problem solving,60,43,,ee sem6,Biomedical Instrumentation for Electrical Engineering (6th Semester),3
+EE605,EE605,Electrical Engineering,6th Semester,Power System Analysis,Advanced,basics analysis,theory practical problem solving,60,45,,ee sem6,Power System Analysis for Electrical Engineering (6th Semester),3
+EE606,EE606,Electrical Engineering,6th Semester,Power System Protection,Advanced,basics analysis,theory practical problem solving,60,47,,ee sem6,Power System Protection for Electrical Engineering (6th Semester),3
+EE607,EE607,Electrical Engineering,6th Semester,PLC & SCADA,Advanced,basics analysis,theory practical problem solving,60,49,,ee sem6,PLC & SCADA for Electrical Engineering (6th Semester),3
+EE608,EE608,Electrical Engineering,6th Semester,Electric Vehicles,Advanced,basics analysis,theory practical problem solving,60,36,,ee sem6,Electric Vehicles for Electrical Engineering (6th Semester),4
+EE701,EE701,Electrical Engineering,7th Semester,IoT Hardware Design,Advanced,basics analysis,theory practical problem solving,60,37,EE601,ee sem7,IoT Hardware Design for Electrical Engineering (7th Semester),3
+EE702,EE702,Electrical Engineering,7th Semester,Audio & Acoustic Eng,Advanced,basics analysis,theory practical problem solving,60,39,EE602,ee sem7,Audio & Acoustic Eng for Electrical Engineering (7th Semester),3
+EE703,EE703,Electrical Engineering,7th Semester,Nanoelectronics,Advanced,basics analysis,theory practical problem solving,60,41,,ee sem7,Nanoelectronics for Electrical Engineering (7th Semester),3
+EE704,EE704,Electrical Engineering,7th Semester,Solid State Devices,Advanced,basics analysis,theory practical problem solving,60,43,,ee sem7,Solid State Devices for Electrical Engineering (7th Semester),3
+EE705,EE705,Electrical Engineering,7th Semester,Photovoltaics,Advanced,basics analysis,theory practical problem solving,60,45,,ee sem7,Photovoltaics for Electrical Engineering (7th Semester),3
+EE706,EE706,Electrical Engineering,7th Semester,Energy Storage Systems,Advanced,basics analysis,theory practical problem solving,60,47,,ee sem7,Energy Storage Systems for Electrical Engineering (7th Semester),3
+EE707,EE707,Electrical Engineering,7th Semester,Satellite Communications,Advanced,basics analysis,theory practical problem solving,60,49,,ee sem7,Satellite Communications for Electrical Engineering (7th Semester),3
+EE708,EE708,Electrical Engineering,7th Semester,Radar Systems,Advanced,basics analysis,theory practical problem solving,60,36,,ee sem7,Radar Systems for Electrical Engineering (7th Semester),4
+EE801,EE801,Electrical Engineering,8th Semester,Filter Design,Advanced,basics analysis,theory practical problem solving,60,37,EE701,ee sem8,Filter Design for Electrical Engineering (8th Semester),3
+EE802,EE802,Electrical Engineering,8th Semester,Mechatronics Lab,Advanced,basics analysis,theory practical problem solving,60,39,EE702,ee sem8,Mechatronics Lab for Electrical Engineering (8th Semester),3
+EE803,EE803,Electrical Engineering,8th Semester,Final Year Project I,Advanced,basics analysis,theory practical problem solving,60,41,,ee sem8,Final Year Project I for Electrical Engineering (8th Semester),3
+EE804,EE804,Electrical Engineering,8th Semester,Final Year Project II,Advanced,basics analysis,theory practical problem solving,60,43,,ee sem8,Final Year Project II for Electrical Engineering (8th Semester),3
+EE805,EE805,Electrical Engineering,8th Semester,Engineering Management,Advanced,basics analysis,theory practical problem solving,60,45,,ee sem8,Engineering Management for Electrical Engineering (8th Semester),3
+EE806,EE806,Electrical Engineering,8th Semester,Safety & Standards,Advanced,basics analysis,theory practical problem solving,60,47,,ee sem8,Safety & Standards for Electrical Engineering (8th Semester),3
+EE807,EE807,Electrical Engineering,8th Semester,Tech Entrepreneurship,Advanced,basics analysis,theory practical problem solving,60,49,,ee sem8,Tech Entrepreneurship for Electrical Engineering (8th Semester),3
+EE808,EE808,Electrical Engineering,8th Semester,Professional Ethics,Advanced,basics analysis,theory practical problem solving,60,36,,ee sem8,Professional Ethics for Electrical Engineering (8th Semester),4
+ME101,ME101,Mechanical Engineering,1st Semester,Engineering Mechanics,Beginner,basics analysis,theory practical problem solving,60,37,,me sem1,Engineering Mechanics for Mechanical Engineering (1st Semester),3
+ME102,ME102,Mechanical Engineering,1st Semester,Workshop Technology,Beginner,basics analysis,theory practical problem solving,60,39,,me sem1,Workshop Technology for Mechanical Engineering (1st Semester),3
+ME103,ME103,Mechanical Engineering,1st Semester,Calculus I,Beginner,basics analysis,theory practical problem solving,60,41,,me sem1,Calculus I for Mechanical Engineering (1st Semester),3
+ME104,ME104,Mechanical Engineering,1st Semester,Engineering Drawing & CAD,Beginner,basics analysis,theory practical problem solving,60,43,,me sem1,Engineering Drawing & CAD for Mechanical Engineering (1st Semester),3
+ME105,ME105,Mechanical Engineering,1st Semester,Applied Physics,Beginner,basics analysis,theory practical problem solving,60,45,,me sem1,Applied Physics for Mechanical Engineering (1st Semester),3
+ME106,ME106,Mechanical Engineering,1st Semester,Intro to Computing,Beginner,basics analysis,theory practical problem solving,60,47,,me sem1,Intro to Computing for Mechanical Engineering (1st Semester),3
+ME107,ME107,Mechanical Engineering,1st Semester,Technical Communication,Beginner,basics analysis,theory practical problem solving,60,49,,me sem1,Technical Communication for Mechanical Engineering (1st Semester),3
+ME108,ME108,Mechanical Engineering,1st Semester,Chemistry for Engineers,Beginner,basics analysis,theory practical problem solving,60,36,,me sem1,Chemistry for Engineers for Mechanical Engineering (1st Semester),4
+ME201,ME201,Mechanical Engineering,2nd Semester,Statics,Beginner,basics analysis,theory practical problem solving,60,37,ME101,me sem2,Statics for Mechanical Engineering (2nd Semester),3
+ME202,ME202,Mechanical Engineering,2nd Semester,Thermodynamics I,Beginner,basics analysis,theory practical problem solving,60,39,ME102,me sem2,Thermodynamics I for Mechanical Engineering (2nd Semester),3
+ME203,ME203,Mechanical Engineering,2nd Semester,Engineering Materials,Beginner,basics analysis,theory practical problem solving,60,41,,me sem2,Engineering Materials for Mechanical Engineering (2nd Semester),3
+ME204,ME204,Mechanical Engineering,2nd Semester,Linear Algebra,Beginner,basics analysis,theory practical problem solving,60,43,,me sem2,Linear Algebra for Mechanical Engineering (2nd Semester),3
+ME205,ME205,Mechanical Engineering,2nd Semester,Dynamics,Beginner,basics analysis,theory practical problem solving,60,45,,me sem2,Dynamics for Mechanical Engineering (2nd Semester),3
+ME206,ME206,Mechanical Engineering,2nd Semester,Thermodynamics II,Beginner,basics analysis,theory practical problem solving,60,47,,me sem2,Thermodynamics II for Mechanical Engineering (2nd Semester),3
+ME207,ME207,Mechanical Engineering,2nd Semester,Manufacturing Processes I,Beginner,basics analysis,theory practical problem solving,60,49,,me sem2,Manufacturing Processes I for Mechanical Engineering (2nd Semester),3
+ME208,ME208,Mechanical Engineering,2nd Semester,Fluid Mechanics I,Beginner,basics analysis,theory practical problem solving,60,36,,me sem2,Fluid Mechanics I for Mechanical Engineering (2nd Semester),4
+ME301,ME301,Mechanical Engineering,3rd Semester,Mechanics of Materials I,Intermediate,basics analysis,theory practical problem solving,60,37,ME201,me sem3,Mechanics of Materials I for Mechanical Engineering (3rd Semester),3
+ME302,ME302,Mechanical Engineering,3rd Semester,Mechanics of Materials II,Intermediate,basics analysis,theory practical problem solving,60,39,ME202,me sem3,Mechanics of Materials II for Mechanical Engineering (3rd Semester),3
+ME303,ME303,Mechanical Engineering,3rd Semester,Machine Design I,Intermediate,basics analysis,theory practical problem solving,60,41,,me sem3,Machine Design I for Mechanical Engineering (3rd Semester),3
+ME304,ME304,Mechanical Engineering,3rd Semester,Differential Equations,Intermediate,basics analysis,theory practical problem solving,60,43,,me sem3,Differential Equations for Mechanical Engineering (3rd Semester),3
+ME305,ME305,Mechanical Engineering,3rd Semester,Fluid Mechanics II,Intermediate,basics analysis,theory practical problem solving,60,45,,me sem3,Fluid Mechanics II for Mechanical Engineering (3rd Semester),3
+ME306,ME306,Mechanical Engineering,3rd Semester,Manufacturing Processes II,Intermediate,basics analysis,theory practical problem solving,60,47,,me sem3,Manufacturing Processes II for Mechanical Engineering (3rd Semester),3
+ME307,ME307,Mechanical Engineering,3rd Semester,Numerical Methods,Intermediate,basics analysis,theory practical problem solving,60,49,,me sem3,Numerical Methods for Mechanical Engineering (3rd Semester),3
+ME308,ME308,Mechanical Engineering,3rd Semester,Electrical Technology,Intermediate,basics analysis,theory practical problem solving,60,36,,me sem3,Electrical Technology for Mechanical Engineering (3rd Semester),4
+ME401,ME401,Mechanical Engineering,4th Semester,Heat & Mass Transfer,Intermediate,basics analysis,theory practical problem solving,60,37,ME301,me sem4,Heat & Mass Transfer for Mechanical Engineering (4th Semester),3
+ME402,ME402,Mechanical Engineering,4th Semester,Machine Design II,Intermediate,basics analysis,theory practical problem solving,60,39,ME302,me sem4,Machine Design II for Mechanical Engineering (4th Semester),3
+ME403,ME403,Mechanical Engineering,4th Semester,Theory of Machines,Intermediate,basics analysis,theory practical problem solving,60,41,,me sem4,Theory of Machines for Mechanical Engineering (4th Semester),3
+ME404,ME404,Mechanical Engineering,4th Semester,Measurements & Control,Intermediate,basics analysis,theory practical problem solving,60,43,,me sem4,Measurements & Control for Mechanical Engineering (4th Semester),3
+ME405,ME405,Mechanical Engineering,4th Semester,Metrology & QA,Intermediate,basics analysis,theory practical problem solving,60,45,,me sem4,Metrology & QA for Mechanical Engineering (4th Semester),3
+ME406,ME406,Mechanical Engineering,4th Semester,Internal Combustion Engines,Intermediate,basics analysis,theory practical problem solving,60,47,,me sem4,Internal Combustion Engines for Mechanical Engineering (4th Semester),3
+ME407,ME407,Mechanical Engineering,4th Semester,Refrigeration & HVAC,Intermediate,basics analysis,theory practical problem solving,60,49,,me sem4,Refrigeration & HVAC for Mechanical Engineering (4th Semester),3
+ME408,ME408,Mechanical Engineering,4th Semester,Mechanical Vibrations,Intermediate,basics analysis,theory practical problem solving,60,36,,me sem4,Mechanical Vibrations for Mechanical Engineering (4th Semester),4
+ME501,ME501,Mechanical Engineering,5th Semester,Finite Element Analysis,Intermediate,basics analysis,theory practical problem solving,60,37,ME401,me sem5,Finite Element Analysis for Mechanical Engineering (5th Semester),3
+ME502,ME502,Mechanical Engineering,5th Semester,CAD/CAM & CNC,Intermediate,basics analysis,theory practical problem solving,60,39,ME402,me sem5,CAD/CAM & CNC for Mechanical Engineering (5th Semester),3
+ME503,ME503,Mechanical Engineering,5th Semester,Robotics & Mechatronics,Intermediate,basics analysis,theory practical problem solving,60,41,,me sem5,Robotics & Mechatronics for Mechanical Engineering (5th Semester),3
+ME504,ME504,Mechanical Engineering,5th Semester,Turbomachinery,Intermediate,basics analysis,theory practical problem solving,60,43,,me sem5,Turbomachinery for Mechanical Engineering (5th Semester),3
+ME505,ME505,Mechanical Engineering,5th Semester,Gas Dynamics,Intermediate,basics analysis,theory practical problem solving,60,45,,me sem5,Gas Dynamics for Mechanical Engineering (5th Semester),3
+ME506,ME506,Mechanical Engineering,5th Semester,Renewable Thermal Energy,Intermediate,basics analysis,theory practical problem solving,60,47,,me sem5,Renewable Thermal Energy for Mechanical Engineering (5th Semester),3
+ME507,ME507,Mechanical Engineering,5th Semester,Composite Materials,Intermediate,basics analysis,theory practical problem solving,60,49,,me sem5,Composite Materials for Mechanical Engineering (5th Semester),3
+ME508,ME508,Mechanical Engineering,5th Semester,Automotive Engineering,Intermediate,basics analysis,theory practical problem solving,60,36,,me sem5,Automotive Engineering for Mechanical Engineering (5th Semester),4
+ME601,ME601,Mechanical Engineering,6th Semester,Industrial Automation,Advanced,basics analysis,theory practical problem solving,60,37,ME501,me sem6,Industrial Automation for Mechanical Engineering (6th Semester),3
+ME602,ME602,Mechanical Engineering,6th Semester,Operations Research,Advanced,basics analysis,theory practical problem solving,60,39,ME502,me sem6,Operations Research for Mechanical Engineering (6th Semester),3
+ME603,ME603,Mechanical Engineering,6th Semester,Hydraulics & Pneumatics,Advanced,basics analysis,theory practical problem solving,60,41,,me sem6,Hydraulics & Pneumatics for Mechanical Engineering (6th Semester),3
+ME604,ME604,Mechanical Engineering,6th Semester,Tribology,Advanced,basics analysis,theory practical problem solving,60,43,,me sem6,Tribology for Mechanical Engineering (6th Semester),3
+ME605,ME605,Mechanical Engineering,6th Semester,Additive Manufacturing,Advanced,basics analysis,theory practical problem solving,60,45,,me sem6,Additive Manufacturing for Mechanical Engineering (6th Semester),3
+ME606,ME606,Mechanical Engineering,6th Semester,Non-Destructive Testing,Advanced,basics analysis,theory practical problem solving,60,47,,me sem6,Non-Destructive Testing for Mechanical Engineering (6th Semester),3
+ME607,ME607,Mechanical Engineering,6th Semester,Power Plant Engineering,Advanced,basics analysis,theory practical problem solving,60,49,,me sem6,Power Plant Engineering for Mechanical Engineering (6th Semester),3
+ME608,ME608,Mechanical Engineering,6th Semester,Aerodynamics,Advanced,basics analysis,theory practical problem solving,60,36,,me sem6,Aerodynamics for Mechanical Engineering (6th Semester),4
+ME701,ME701,Mechanical Engineering,7th Semester,Computational Fluid Dynamics,Advanced,basics analysis,theory practical problem solving,60,37,ME601,me sem7,Computational Fluid Dynamics for Mechanical Engineering (7th Semester),3
+ME702,ME702,Mechanical Engineering,7th Semester,Fracture Mechanics,Advanced,basics analysis,theory practical problem solving,60,39,ME602,me sem7,Fracture Mechanics for Mechanical Engineering (7th Semester),3
+ME703,ME703,Mechanical Engineering,7th Semester,Welding Technology,Advanced,basics analysis,theory practical problem solving,60,41,,me sem7,Welding Technology for Mechanical Engineering (7th Semester),3
+ME704,ME704,Mechanical Engineering,7th Semester,Energy Auditing,Advanced,basics analysis,theory practical problem solving,60,43,,me sem7,Energy Auditing for Mechanical Engineering (7th Semester),3
+ME705,ME705,Mechanical Engineering,7th Semester,Supply Chain for Engineers,Advanced,basics analysis,theory practical problem solving,60,45,,me sem7,Supply Chain for Engineers for Mechanical Engineering (7th Semester),3
+ME706,ME706,Mechanical Engineering,7th Semester,Plant Maintenance,Advanced,basics analysis,theory practical problem solving,60,47,,me sem7,Plant Maintenance for Mechanical Engineering (7th Semester),3
+ME707,ME707,Mechanical Engineering,7th Semester,Micro-Electro-Mechanical Sys,Advanced,basics analysis,theory practical problem solving,60,49,,me sem7,Micro-Electro-Mechanical Sys for Mechanical Engineering (7th Semester),3
+ME708,ME708,Mechanical Engineering,7th Semester,Biomechanics,Advanced,basics analysis,theory practical problem solving,60,36,,me sem7,Biomechanics for Mechanical Engineering (7th Semester),4
+ME801,ME801,Mechanical Engineering,8th Semester,Acoustic Engineering,Advanced,basics analysis,theory practical problem solving,60,37,ME701,me sem8,Acoustic Engineering for Mechanical Engineering (8th Semester),3
+ME802,ME802,Mechanical Engineering,8th Semester,Project Management,Advanced,basics analysis,theory practical problem solving,60,39,ME702,me sem8,Project Management for Mechanical Engineering (8th Semester),3
+ME803,ME803,Mechanical Engineering,8th Semester,Final Year Project I,Advanced,basics analysis,theory practical problem solving,60,41,,me sem8,Final Year Project I for Mechanical Engineering (8th Semester),3
+ME804,ME804,Mechanical Engineering,8th Semester,Final Year Project II,Advanced,basics analysis,theory practical problem solving,60,43,,me sem8,Final Year Project II for Mechanical Engineering (8th Semester),3
+ME805,ME805,Mechanical Engineering,8th Semester,Safety Engineering,Advanced,basics analysis,theory practical problem solving,60,45,,me sem8,Safety Engineering for Mechanical Engineering (8th Semester),3
+ME806,ME806,Mechanical Engineering,8th Semester,Industrial Economics,Advanced,basics analysis,theory practical problem solving,60,47,,me sem8,Industrial Economics for Mechanical Engineering (8th Semester),3
+ME807,ME807,Mechanical Engineering,8th Semester,Entrepreneurship,Advanced,basics analysis,theory practical problem solving,60,49,,me sem8,Entrepreneurship for Mechanical Engineering (8th Semester),3
+ME808,ME808,Mechanical Engineering,8th Semester,Engineering Ethics,Advanced,basics analysis,theory practical problem solving,60,36,,me sem8,Engineering Ethics for Mechanical Engineering (8th Semester),4
+BIO101,BIO101,Biology,1st Semester,Introductory Biology,Beginner,basics analysis,theory practical problem solving,60,37,,bio sem1,Introductory Biology for Biology (1st Semester),3
+BIO102,BIO102,Biology,1st Semester,General Chemistry,Beginner,basics analysis,theory practical problem solving,60,39,,bio sem1,General Chemistry for Biology (1st Semester),3
+BIO103,BIO103,Biology,1st Semester,Cell Biology,Beginner,basics analysis,theory practical problem solving,60,41,,bio sem1,Cell Biology for Biology (1st Semester),3
+BIO104,BIO104,Biology,1st Semester,Plant Diversity,Beginner,basics analysis,theory practical problem solving,60,43,,bio sem1,Plant Diversity for Biology (1st Semester),3
+BIO105,BIO105,Biology,1st Semester,Animal Diversity,Beginner,basics analysis,theory practical problem solving,60,45,,bio sem1,Animal Diversity for Biology (1st Semester),3
+BIO106,BIO106,Biology,1st Semester,Basic Mathematics,Beginner,basics analysis,theory practical problem solving,60,47,,bio sem1,Basic Mathematics for Biology (1st Semester),3
+BIO107,BIO107,Biology,1st Semester,English Composition,Beginner,basics analysis,theory practical problem solving,60,49,,bio sem1,English Composition for Biology (1st Semester),3
+BIO108,BIO108,Biology,1st Semester,Lab Safety & Techniques,Beginner,basics analysis,theory practical problem solving,60,36,,bio sem1,Lab Safety & Techniques for Biology (1st Semester),4
+BIO201,BIO201,Biology,2nd Semester,Genetics & Heredity,Beginner,basics analysis,theory practical problem solving,60,37,BIO101,bio sem2,Genetics & Heredity for Biology (2nd Semester),3
+BIO202,BIO202,Biology,2nd Semester,Microbiology I,Beginner,basics analysis,theory practical problem solving,60,39,BIO102,bio sem2,Microbiology I for Biology (2nd Semester),3
+BIO203,BIO203,Biology,2nd Semester,Biochemistry I,Beginner,basics analysis,theory practical problem solving,60,41,,bio sem2,Biochemistry I for Biology (2nd Semester),3
+BIO204,BIO204,Biology,2nd Semester,Organic Chemistry,Beginner,basics analysis,theory practical problem solving,60,43,,bio sem2,Organic Chemistry for Biology (2nd Semester),3
+BIO205,BIO205,Biology,2nd Semester,Ecology & Environment,Beginner,basics analysis,theory practical problem solving,60,45,,bio sem2,Ecology & Environment for Biology (2nd Semester),3
+BIO206,BIO206,Biology,2nd Semester,Biostatistics,Beginner,basics analysis,theory practical problem solving,60,47,,bio sem2,Biostatistics for Biology (2nd Semester),3
+BIO207,BIO207,Biology,2nd Semester,Molecular Biology I,Beginner,basics analysis,theory practical problem solving,60,49,,bio sem2,Molecular Biology I for Biology (2nd Semester),3
+BIO208,BIO208,Biology,2nd Semester,Mycology & Phycology,Beginner,basics analysis,theory practical problem solving,60,36,,bio sem2,Mycology & Phycology for Biology (2nd Semester),4
+BIO301,BIO301,Biology,3rd Semester,Microbiology II,Intermediate,basics analysis,theory practical problem solving,60,37,BIO201,bio sem3,Microbiology II for Biology (3rd Semester),3
+BIO302,BIO302,Biology,3rd Semester,Biochemistry II,Intermediate,basics analysis,theory practical problem solving,60,39,BIO202,bio sem3,Biochemistry II for Biology (3rd Semester),3
+BIO303,BIO303,Biology,3rd Semester,Immunology,Intermediate,basics analysis,theory practical problem solving,60,41,,bio sem3,Immunology for Biology (3rd Semester),3
+BIO304,BIO304,Biology,3rd Semester,Evolutionary Biology,Intermediate,basics analysis,theory practical problem solving,60,43,,bio sem3,Evolutionary Biology for Biology (3rd Semester),3
+BIO305,BIO305,Biology,3rd Semester,Plant Physiology,Intermediate,basics analysis,theory practical problem solving,60,45,,bio sem3,Plant Physiology for Biology (3rd Semester),3
+BIO306,BIO306,Biology,3rd Semester,Animal Physiology,Intermediate,basics analysis,theory practical problem solving,60,47,,bio sem3,Animal Physiology for Biology (3rd Semester),3
+BIO307,BIO307,Biology,3rd Semester,Developmental Biology,Intermediate,basics analysis,theory practical problem solving,60,49,,bio sem3,Developmental Biology for Biology (3rd Semester),3
+BIO308,BIO308,Biology,3rd Semester,Virology,Intermediate,basics analysis,theory practical problem solving,60,36,,bio sem3,Virology for Biology (3rd Semester),4
+BIO401,BIO401,Biology,4th Semester,Molecular Biology II,Intermediate,basics analysis,theory practical problem solving,60,37,BIO301,bio sem4,Molecular Biology II for Biology (4th Semester),3
+BIO402,BIO402,Biology,4th Semester,Bioinformatics I,Intermediate,basics analysis,theory practical problem solving,60,39,BIO302,bio sem4,Bioinformatics I for Biology (4th Semester),3
+BIO403,BIO403,Biology,4th Semester,Genomics & Proteomics,Intermediate,basics analysis,theory practical problem solving,60,41,,bio sem4,Genomics & Proteomics for Biology (4th Semester),3
+BIO404,BIO404,Biology,4th Semester,Biotechnology Basics,Intermediate,basics analysis,theory practical problem solving,60,43,,bio sem4,Biotechnology Basics for Biology (4th Semester),3
+BIO405,BIO405,Biology,4th Semester,Parasitology,Intermediate,basics analysis,theory practical problem solving,60,45,,bio sem4,Parasitology for Biology (4th Semester),3
+BIO406,BIO406,Biology,4th Semester,Entomology,Intermediate,basics analysis,theory practical problem solving,60,47,,bio sem4,Entomology for Biology (4th Semester),3
+BIO407,BIO407,Biology,4th Semester,Soil & Agricultural Bio,Intermediate,basics analysis,theory practical problem solving,60,49,,bio sem4,Soil & Agricultural Bio for Biology (4th Semester),3
+BIO408,BIO408,Biology,4th Semester,Environmental Toxicology,Intermediate,basics analysis,theory practical problem solving,60,36,,bio sem4,Environmental Toxicology for Biology (4th Semester),4
+BIO501,BIO501,Biology,5th Semester,Bioinformatics II,Intermediate,basics analysis,theory practical problem solving,60,37,BIO401,bio sem5,Bioinformatics II for Biology (5th Semester),3
+BIO502,BIO502,Biology,5th Semester,Recombinant DNA Tech,Intermediate,basics analysis,theory practical problem solving,60,39,BIO402,bio sem5,Recombinant DNA Tech for Biology (5th Semester),3
+BIO503,BIO503,Biology,5th Semester,Enzyme Kinetics,Intermediate,basics analysis,theory practical problem solving,60,41,,bio sem5,Enzyme Kinetics for Biology (5th Semester),3
+BIO504,BIO504,Biology,5th Semester,Clinical Diagnostics,Intermediate,basics analysis,theory practical problem solving,60,43,,bio sem5,Clinical Diagnostics for Biology (5th Semester),3
+BIO505,BIO505,Biology,5th Semester,Marine Biology,Intermediate,basics analysis,theory practical problem solving,60,45,,bio sem5,Marine Biology for Biology (5th Semester),3
+BIO506,BIO506,Biology,5th Semester,Conservation Biology,Intermediate,basics analysis,theory practical problem solving,60,47,,bio sem5,Conservation Biology for Biology (5th Semester),3
+BIO507,BIO507,Biology,5th Semester,Neurobiology,Intermediate,basics analysis,theory practical problem solving,60,49,,bio sem5,Neurobiology for Biology (5th Semester),3
+BIO508,BIO508,Biology,5th Semester,Endocrinology,Intermediate,basics analysis,theory practical problem solving,60,36,,bio sem5,Endocrinology for Biology (5th Semester),4
+BIO601,BIO601,Biology,6th Semester,Plant Pathology,Advanced,basics analysis,theory practical problem solving,60,37,BIO501,bio sem6,Plant Pathology for Biology (6th Semester),3
+BIO602,BIO602,Biology,6th Semester,Animal Behavior,Advanced,basics analysis,theory practical problem solving,60,39,BIO502,bio sem6,Animal Behavior for Biology (6th Semester),3
+BIO603,BIO603,Biology,6th Semester,Cancer Biology,Advanced,basics analysis,theory practical problem solving,60,41,,bio sem6,Cancer Biology for Biology (6th Semester),3
+BIO604,BIO604,Biology,6th Semester,Stem Cell Biology,Advanced,basics analysis,theory practical problem solving,60,43,,bio sem6,Stem Cell Biology for Biology (6th Semester),3
+BIO605,BIO605,Biology,6th Semester,Industrial Microbiology,Advanced,basics analysis,theory practical problem solving,60,45,,bio sem6,Industrial Microbiology for Biology (6th Semester),3
+BIO606,BIO606,Biology,6th Semester,Food Biotechnology,Advanced,basics analysis,theory practical problem solving,60,47,,bio sem6,Food Biotechnology for Biology (6th Semester),3
+BIO607,BIO607,Biology,6th Semester,Bioethics & Biosafety,Advanced,basics analysis,theory practical problem solving,60,49,,bio sem6,Bioethics & Biosafety for Biology (6th Semester),3
+BIO608,BIO608,Biology,6th Semester,Research Methodology,Advanced,basics analysis,theory practical problem solving,60,36,,bio sem6,Research Methodology for Biology (6th Semester),4
+BIO701,BIO701,Biology,7th Semester,Synthetic Biology,Advanced,basics analysis,theory practical problem solving,60,37,BIO601,bio sem7,Synthetic Biology for Biology (7th Semester),3
+BIO702,BIO702,Biology,7th Semester,Epigenetics,Advanced,basics analysis,theory practical problem solving,60,39,BIO602,bio sem7,Epigenetics for Biology (7th Semester),3
+BIO703,BIO703,Biology,7th Semester,Systems Biology,Advanced,basics analysis,theory practical problem solving,60,41,,bio sem7,Systems Biology for Biology (7th Semester),3
+BIO704,BIO704,Biology,7th Semester,Pharmacology Basics,Advanced,basics analysis,theory practical problem solving,60,43,,bio sem7,Pharmacology Basics for Biology (7th Semester),3
+BIO705,BIO705,Biology,7th Semester,Epidemiology,Advanced,basics analysis,theory practical problem solving,60,45,,bio sem7,Epidemiology for Biology (7th Semester),3
+BIO706,BIO706,Biology,7th Semester,Nanobiotechnology,Advanced,basics analysis,theory practical problem solving,60,47,,bio sem7,Nanobiotechnology for Biology (7th Semester),3
+BIO707,BIO707,Biology,7th Semester,Agricultural Genomics,Advanced,basics analysis,theory practical problem solving,60,49,,bio sem7,Agricultural Genomics for Biology (7th Semester),3
+BIO708,BIO708,Biology,7th Semester,Wildlife Management,Advanced,basics analysis,theory practical problem solving,60,36,,bio sem7,Wildlife Management for Biology (7th Semester),4
+BIO801,BIO801,Biology,8th Semester,Biodiversity Assessment,Advanced,basics analysis,theory practical problem solving,60,37,BIO701,bio sem8,Biodiversity Assessment for Biology (8th Semester),3
+BIO802,BIO802,Biology,8th Semester,Scientific Writing,Advanced,basics analysis,theory practical problem solving,60,39,BIO702,bio sem8,Scientific Writing for Biology (8th Semester),3
+BIO803,BIO803,Biology,8th Semester,Research Project I,Advanced,basics analysis,theory practical problem solving,60,41,,bio sem8,Research Project I for Biology (8th Semester),3
+BIO804,BIO804,Biology,8th Semester,Research Project II,Advanced,basics analysis,theory practical problem solving,60,43,,bio sem8,Research Project II for Biology (8th Semester),3
+BIO805,BIO805,Biology,8th Semester,Bio-entrepreneurship,Advanced,basics analysis,theory practical problem solving,60,45,,bio sem8,Bio-entrepreneurship for Biology (8th Semester),3
+BIO806,BIO806,Biology,8th Semester,Global Health Issues,Advanced,basics analysis,theory practical problem solving,60,47,,bio sem8,Global Health Issues for Biology (8th Semester),3
+BIO807,BIO807,Biology,8th Semester,Climate & Ecosystems,Advanced,basics analysis,theory practical problem solving,60,49,,bio sem8,Climate & Ecosystems for Biology (8th Semester),3
+BIO808,BIO808,Biology,8th Semester,Field Biology Seminar,Advanced,basics analysis,theory practical problem solving,60,36,,bio sem8,Field Biology Seminar for Biology (8th Semester),4
+FIN101,FIN101,Business & Finance,1st Semester,Principles of Accounting,Beginner,basics analysis,theory practical problem solving,60,37,,fin sem1,Principles of Accounting for Business & Finance (1st Semester),3
+FIN102,FIN102,Business & Finance,1st Semester,Intro to Business,Beginner,basics analysis,theory practical problem solving,60,39,,fin sem1,Intro to Business for Business & Finance (1st Semester),3
+FIN103,FIN103,Business & Finance,1st Semester,Business Mathematics,Beginner,basics analysis,theory practical problem solving,60,41,,fin sem1,Business Mathematics for Business & Finance (1st Semester),3
+FIN104,FIN104,Business & Finance,1st Semester,Microeconomics,Beginner,basics analysis,theory practical problem solving,60,43,,fin sem1,Microeconomics for Business & Finance (1st Semester),3
+FIN105,FIN105,Business & Finance,1st Semester,Business Communication,Beginner,basics analysis,theory practical problem solving,60,45,,fin sem1,Business Communication for Business & Finance (1st Semester),3
+FIN106,FIN106,Business & Finance,1st Semester,IT for Business,Beginner,basics analysis,theory practical problem solving,60,47,,fin sem1,IT for Business for Business & Finance (1st Semester),3
+FIN107,FIN107,Business & Finance,1st Semester,Principles of Management,Beginner,basics analysis,theory practical problem solving,60,49,,fin sem1,Principles of Management for Business & Finance (1st Semester),3
+FIN108,FIN108,Business & Finance,1st Semester,English Composition,Beginner,basics analysis,theory practical problem solving,60,36,,fin sem1,English Composition for Business & Finance (1st Semester),4
+FIN201,FIN201,Business & Finance,2nd Semester,Financial Accounting,Beginner,basics analysis,theory practical problem solving,60,37,FIN101,fin sem2,Financial Accounting for Business & Finance (2nd Semester),3
+FIN202,FIN202,Business & Finance,2nd Semester,Macroeconomics,Beginner,basics analysis,theory practical problem solving,60,39,FIN102,fin sem2,Macroeconomics for Business & Finance (2nd Semester),3
+FIN203,FIN203,Business & Finance,2nd Semester,Business Statistics,Beginner,basics analysis,theory practical problem solving,60,41,,fin sem2,Business Statistics for Business & Finance (2nd Semester),3
+FIN204,FIN204,Business & Finance,2nd Semester,Marketing Principles,Beginner,basics analysis,theory practical problem solving,60,43,,fin sem2,Marketing Principles for Business & Finance (2nd Semester),3
+FIN205,FIN205,Business & Finance,2nd Semester,Cost Accounting,Beginner,basics analysis,theory practical problem solving,60,45,,fin sem2,Cost Accounting for Business & Finance (2nd Semester),3
+FIN206,FIN206,Business & Finance,2nd Semester,Organizational Behavior,Beginner,basics analysis,theory practical problem solving,60,47,,fin sem2,Organizational Behavior for Business & Finance (2nd Semester),3
+FIN207,FIN207,Business & Finance,2nd Semester,Commercial Law,Beginner,basics analysis,theory practical problem solving,60,49,,fin sem2,Commercial Law for Business & Finance (2nd Semester),3
+FIN208,FIN208,Business & Finance,2nd Semester,E-Commerce Basics,Beginner,basics analysis,theory practical problem solving,60,36,,fin sem2,E-Commerce Basics for Business & Finance (2nd Semester),4
+FIN301,FIN301,Business & Finance,3rd Semester,Corporate Finance,Intermediate,basics analysis,theory practical problem solving,60,37,FIN201,fin sem3,Corporate Finance for Business & Finance (3rd Semester),3
+FIN302,FIN302,Business & Finance,3rd Semester,Managerial Accounting,Intermediate,basics analysis,theory practical problem solving,60,39,FIN202,fin sem3,Managerial Accounting for Business & Finance (3rd Semester),3
+FIN303,FIN303,Business & Finance,3rd Semester,Financial Markets & Banking,Intermediate,basics analysis,theory practical problem solving,60,41,,fin sem3,Financial Markets & Banking for Business & Finance (3rd Semester),3
+FIN304,FIN304,Business & Finance,3rd Semester,Taxation Basics,Intermediate,basics analysis,theory practical problem solving,60,43,,fin sem3,Taxation Basics for Business & Finance (3rd Semester),3
+FIN305,FIN305,Business & Finance,3rd Semester,Human Resource Mgmt,Intermediate,basics analysis,theory practical problem solving,60,45,,fin sem3,Human Resource Mgmt for Business & Finance (3rd Semester),3
+FIN306,FIN306,Business & Finance,3rd Semester,Supply Chain Mgmt,Intermediate,basics analysis,theory practical problem solving,60,47,,fin sem3,Supply Chain Mgmt for Business & Finance (3rd Semester),3
+FIN307,FIN307,Business & Finance,3rd Semester,Auditing & Assurance,Intermediate,basics analysis,theory practical problem solving,60,49,,fin sem3,Auditing & Assurance for Business & Finance (3rd Semester),3
+FIN308,FIN308,Business & Finance,3rd Semester,Quantitative Methods,Intermediate,basics analysis,theory practical problem solving,60,36,,fin sem3,Quantitative Methods for Business & Finance (3rd Semester),4
+FIN401,FIN401,Business & Finance,4th Semester,Investment Analysis,Intermediate,basics analysis,theory practical problem solving,60,37,FIN301,fin sem4,Investment Analysis for Business & Finance (4th Semester),3
+FIN402,FIN402,Business & Finance,4th Semester,Portfolio Management,Intermediate,basics analysis,theory practical problem solving,60,39,FIN302,fin sem4,Portfolio Management for Business & Finance (4th Semester),3
+FIN403,FIN403,Business & Finance,4th Semester,Financial Risk Mgmt,Intermediate,basics analysis,theory practical problem solving,60,41,,fin sem4,Financial Risk Mgmt for Business & Finance (4th Semester),3
+FIN404,FIN404,Business & Finance,4th Semester,Econometrics,Intermediate,basics analysis,theory practical problem solving,60,43,,fin sem4,Econometrics for Business & Finance (4th Semester),3
+FIN405,FIN405,Business & Finance,4th Semester,Islamic Banking,Intermediate,basics analysis,theory practical problem solving,60,45,,fin sem4,Islamic Banking for Business & Finance (4th Semester),3
+FIN406,FIN406,Business & Finance,4th Semester,International Finance,Intermediate,basics analysis,theory practical problem solving,60,47,,fin sem4,International Finance for Business & Finance (4th Semester),3
+FIN407,FIN407,Business & Finance,4th Semester,Business Ethics,Intermediate,basics analysis,theory practical problem solving,60,49,,fin sem4,Business Ethics for Business & Finance (4th Semester),3
+FIN408,FIN408,Business & Finance,4th Semester,Operations Management,Intermediate,basics analysis,theory practical problem solving,60,36,,fin sem4,Operations Management for Business & Finance (4th Semester),4
+FIN501,FIN501,Business & Finance,5th Semester,Strategic Valuation & M&A,Intermediate,basics analysis,theory practical problem solving,60,37,FIN401,fin sem5,Strategic Valuation & M&A for Business & Finance (5th Semester),3
+FIN502,FIN502,Business & Finance,5th Semester,Derivatives & Hedging,Intermediate,basics analysis,theory practical problem solving,60,39,FIN402,fin sem5,Derivatives & Hedging for Business & Finance (5th Semester),3
+FIN503,FIN503,Business & Finance,5th Semester,Fixed Income Securities,Intermediate,basics analysis,theory practical problem solving,60,41,,fin sem5,Fixed Income Securities for Business & Finance (5th Semester),3
+FIN504,FIN504,Business & Finance,5th Semester,Corporate Governance,Intermediate,basics analysis,theory practical problem solving,60,43,,fin sem5,Corporate Governance for Business & Finance (5th Semester),3
+FIN505,FIN505,Business & Finance,5th Semester,FinTech & Digital Payments,Intermediate,basics analysis,theory practical problem solving,60,45,,fin sem5,FinTech & Digital Payments for Business & Finance (5th Semester),3
+FIN506,FIN506,Business & Finance,5th Semester,Behavioral Finance,Intermediate,basics analysis,theory practical problem solving,60,47,,fin sem5,Behavioral Finance for Business & Finance (5th Semester),3
+FIN507,FIN507,Business & Finance,5th Semester,Financial Modeling,Intermediate,basics analysis,theory practical problem solving,60,49,,fin sem5,Financial Modeling for Business & Finance (5th Semester),3
+FIN508,FIN508,Business & Finance,5th Semester,Credit Analysis,Intermediate,basics analysis,theory practical problem solving,60,36,,fin sem5,Credit Analysis for Business & Finance (5th Semester),4
+FIN601,FIN601,Business & Finance,6th Semester,Treasury Management,Advanced,basics analysis,theory practical problem solving,60,37,FIN501,fin sem6,Treasury Management for Business & Finance (6th Semester),3
+FIN602,FIN602,Business & Finance,6th Semester,Project Finance,Advanced,basics analysis,theory practical problem solving,60,39,FIN502,fin sem6,Project Finance for Business & Finance (6th Semester),3
+FIN603,FIN603,Business & Finance,6th Semester,Private Equity & VC,Advanced,basics analysis,theory practical problem solving,60,41,,fin sem6,Private Equity & VC for Business & Finance (6th Semester),3
+FIN604,FIN604,Business & Finance,6th Semester,Global Trade Finance,Advanced,basics analysis,theory practical problem solving,60,43,,fin sem6,Global Trade Finance for Business & Finance (6th Semester),3
+FIN605,FIN605,Business & Finance,6th Semester,Public Finance,Advanced,basics analysis,theory practical problem solving,60,45,,fin sem6,Public Finance for Business & Finance (6th Semester),3
+FIN606,FIN606,Business & Finance,6th Semester,Insurance & Risk,Advanced,basics analysis,theory practical problem solving,60,47,,fin sem6,Insurance & Risk for Business & Finance (6th Semester),3
+FIN607,FIN607,Business & Finance,6th Semester,Real Estate Finance,Advanced,basics analysis,theory practical problem solving,60,49,,fin sem6,Real Estate Finance for Business & Finance (6th Semester),3
+FIN608,FIN608,Business & Finance,6th Semester,Research Methodology,Advanced,basics analysis,theory practical problem solving,60,36,,fin sem6,Research Methodology for Business & Finance (6th Semester),4
+FIN701,FIN701,Business & Finance,7th Semester,Algorithmic Trading,Advanced,basics analysis,theory practical problem solving,60,37,FIN601,fin sem7,Algorithmic Trading for Business & Finance (7th Semester),3
+FIN702,FIN702,Business & Finance,7th Semester,ESG & Sustainable Finance,Advanced,basics analysis,theory practical problem solving,60,39,FIN602,fin sem7,ESG & Sustainable Finance for Business & Finance (7th Semester),3
+FIN703,FIN703,Business & Finance,7th Semester,Forensic Accounting,Advanced,basics analysis,theory practical problem solving,60,41,,fin sem7,Forensic Accounting for Business & Finance (7th Semester),3
+FIN704,FIN704,Business & Finance,7th Semester,Wealth Management,Advanced,basics analysis,theory practical problem solving,60,43,,fin sem7,Wealth Management for Business & Finance (7th Semester),3
+FIN705,FIN705,Business & Finance,7th Semester,Mergers & Restructuring,Advanced,basics analysis,theory practical problem solving,60,45,,fin sem7,Mergers & Restructuring for Business & Finance (7th Semester),3
+FIN706,FIN706,Business & Finance,7th Semester,International Taxation,Advanced,basics analysis,theory practical problem solving,60,47,,fin sem7,International Taxation for Business & Finance (7th Semester),3
+FIN707,FIN707,Business & Finance,7th Semester,Data Analytics for Finance,Advanced,basics analysis,theory practical problem solving,60,49,,fin sem7,Data Analytics for Finance for Business & Finance (7th Semester),3
+FIN708,FIN708,Business & Finance,7th Semester,Strategic Management,Advanced,basics analysis,theory practical problem solving,60,36,,fin sem7,Strategic Management for Business & Finance (7th Semester),4
+FIN801,FIN801,Business & Finance,8th Semester,Digital Marketing,Advanced,basics analysis,theory practical problem solving,60,37,FIN701,fin sem8,Digital Marketing for Business & Finance (8th Semester),3
+FIN802,FIN802,Business & Finance,8th Semester,Entrepreneurship,Advanced,basics analysis,theory practical problem solving,60,39,FIN702,fin sem8,Entrepreneurship for Business & Finance (8th Semester),3
+FIN803,FIN803,Business & Finance,8th Semester,Capstone Project I,Advanced,basics analysis,theory practical problem solving,60,41,,fin sem8,Capstone Project I for Business & Finance (8th Semester),3
+FIN804,FIN804,Business & Finance,8th Semester,Capstone Project II,Advanced,basics analysis,theory practical problem solving,60,43,,fin sem8,Capstone Project II for Business & Finance (8th Semester),3
+FIN805,FIN805,Business & Finance,8th Semester,Leadership & Negotiation,Advanced,basics analysis,theory practical problem solving,60,45,,fin sem8,Leadership & Negotiation for Business & Finance (8th Semester),3
+FIN806,FIN806,Business & Finance,8th Semester,Crisis Management,Advanced,basics analysis,theory practical problem solving,60,47,,fin sem8,Crisis Management for Business & Finance (8th Semester),3
+FIN807,FIN807,Business & Finance,8th Semester,Central Banking Policy,Advanced,basics analysis,theory practical problem solving,60,49,,fin sem8,Central Banking Policy for Business & Finance (8th Semester),3
+FIN808,FIN808,Business & Finance,8th Semester,Financial Seminar,Advanced,basics analysis,theory practical problem solving,60,36,,fin sem8,Financial Seminar for Business & Finance (8th Semester),4
+LAW101,LAW101,Law,1st Semester,Introduction to Legal Systems,Beginner,basics analysis,theory practical problem solving,60,37,,law sem1,Introduction to Legal Systems for Law (1st Semester),3
+LAW102,LAW102,Law,1st Semester,Legal English,Beginner,basics analysis,theory practical problem solving,60,39,,law sem1,Legal English for Law (1st Semester),3
+LAW103,LAW103,Law,1st Semester,Political Science,Beginner,basics analysis,theory practical problem solving,60,41,,law sem1,Political Science for Law (1st Semester),3
+LAW104,LAW104,Law,1st Semester,Sociology of Law,Beginner,basics analysis,theory practical problem solving,60,43,,law sem1,Sociology of Law for Law (1st Semester),3
+LAW105,LAW105,Law,1st Semester,Islamic Jurisprudence I,Beginner,basics analysis,theory practical problem solving,60,45,,law sem1,Islamic Jurisprudence I for Law (1st Semester),3
+LAW106,LAW106,Law,1st Semester,Constitutional History,Beginner,basics analysis,theory practical problem solving,60,47,,law sem1,Constitutional History for Law (1st Semester),3
+LAW107,LAW107,Law,1st Semester,Philosophy of Law,Beginner,basics analysis,theory practical problem solving,60,49,,law sem1,Philosophy of Law for Law (1st Semester),3
+LAW108,LAW108,Law,1st Semester,Legal Research Skills,Beginner,basics analysis,theory practical problem solving,60,36,,law sem1,Legal Research Skills for Law (1st Semester),4
+LAW201,LAW201,Law,2nd Semester,Constitutional Law I,Beginner,basics analysis,theory practical problem solving,60,37,LAW101,law sem2,Constitutional Law I for Law (2nd Semester),3
+LAW202,LAW202,Law,2nd Semester,Law of Contract I,Beginner,basics analysis,theory practical problem solving,60,39,LAW102,law sem2,Law of Contract I for Law (2nd Semester),3
+LAW203,LAW203,Law,2nd Semester,Law of Torts I,Beginner,basics analysis,theory practical problem solving,60,41,,law sem2,Law of Torts I for Law (2nd Semester),3
+LAW204,LAW204,Law,2nd Semester,Criminal Law I,Beginner,basics analysis,theory practical problem solving,60,43,,law sem2,Criminal Law I for Law (2nd Semester),3
+LAW205,LAW205,Law,2nd Semester,Islamic Jurisprudence II,Beginner,basics analysis,theory practical problem solving,60,45,,law sem2,Islamic Jurisprudence II for Law (2nd Semester),3
+LAW206,LAW206,Law,2nd Semester,Legal Writing & Drafting,Beginner,basics analysis,theory practical problem solving,60,47,,law sem2,Legal Writing & Drafting for Law (2nd Semester),3
+LAW207,LAW207,Law,2nd Semester,History of Courts,Beginner,basics analysis,theory practical problem solving,60,49,,law sem2,History of Courts for Law (2nd Semester),3
+LAW208,LAW208,Law,2nd Semester,Economics for Lawyers,Beginner,basics analysis,theory practical problem solving,60,36,,law sem2,Economics for Lawyers for Law (2nd Semester),4
+LAW301,LAW301,Law,3rd Semester,Constitutional Law II,Intermediate,basics analysis,theory practical problem solving,60,37,LAW201,law sem3,Constitutional Law II for Law (3rd Semester),3
+LAW302,LAW302,Law,3rd Semester,Law of Contract II,Intermediate,basics analysis,theory practical problem solving,60,39,LAW202,law sem3,Law of Contract II for Law (3rd Semester),3
+LAW303,LAW303,Law,3rd Semester,Law of Torts II,Intermediate,basics analysis,theory practical problem solving,60,41,,law sem3,Law of Torts II for Law (3rd Semester),3
+LAW304,LAW304,Law,3rd Semester,Criminal Law II,Intermediate,basics analysis,theory practical problem solving,60,43,,law sem3,Criminal Law II for Law (3rd Semester),3
+LAW305,LAW305,Law,3rd Semester,Property Law I,Intermediate,basics analysis,theory practical problem solving,60,45,,law sem3,Property Law I for Law (3rd Semester),3
+LAW306,LAW306,Law,3rd Semester,Equity & Trusts,Intermediate,basics analysis,theory practical problem solving,60,47,,law sem3,Equity & Trusts for Law (3rd Semester),3
+LAW307,LAW307,Law,3rd Semester,Administrative Law,Intermediate,basics analysis,theory practical problem solving,60,49,,law sem3,Administrative Law for Law (3rd Semester),3
+LAW308,LAW308,Law,3rd Semester,Family Law I,Intermediate,basics analysis,theory practical problem solving,60,36,,law sem3,Family Law I for Law (3rd Semester),4
+LAW401,LAW401,Law,4th Semester,Property Law II,Intermediate,basics analysis,theory practical problem solving,60,37,LAW301,law sem4,Property Law II for Law (4th Semester),3
+LAW402,LAW402,Law,4th Semester,Family Law II,Intermediate,basics analysis,theory practical problem solving,60,39,LAW302,law sem4,Family Law II for Law (4th Semester),3
+LAW403,LAW403,Law,4th Semester,Corporate Law I,Intermediate,basics analysis,theory practical problem solving,60,41,,law sem4,Corporate Law I for Law (4th Semester),3
+LAW404,LAW404,Law,4th Semester,Public International Law,Intermediate,basics analysis,theory practical problem solving,60,43,,law sem4,Public International Law for Law (4th Semester),3
+LAW405,LAW405,Law,4th Semester,Law of Evidence I,Intermediate,basics analysis,theory practical problem solving,60,45,,law sem4,Law of Evidence I for Law (4th Semester),3
+LAW406,LAW406,Law,4th Semester,Civil Procedure I,Intermediate,basics analysis,theory practical problem solving,60,47,,law sem4,Civil Procedure I for Law (4th Semester),3
+LAW407,LAW407,Law,4th Semester,Criminal Procedure I,Intermediate,basics analysis,theory practical problem solving,60,49,,law sem4,Criminal Procedure I for Law (4th Semester),3
+LAW408,LAW408,Law,4th Semester,Human Rights Law,Intermediate,basics analysis,theory practical problem solving,60,36,,law sem4,Human Rights Law for Law (4th Semester),4
+LAW501,LAW501,Law,5th Semester,Corporate Law II,Intermediate,basics analysis,theory practical problem solving,60,37,LAW401,law sem5,Corporate Law II for Law (5th Semester),3
+LAW502,LAW502,Law,5th Semester,Law of Evidence II,Intermediate,basics analysis,theory practical problem solving,60,39,LAW402,law sem5,Law of Evidence II for Law (5th Semester),3
+LAW503,LAW503,Law,5th Semester,Civil Procedure II,Intermediate,basics analysis,theory practical problem solving,60,41,,law sem5,Civil Procedure II for Law (5th Semester),3
+LAW504,LAW504,Law,5th Semester,Criminal Procedure II,Intermediate,basics analysis,theory practical problem solving,60,43,,law sem5,Criminal Procedure II for Law (5th Semester),3
+LAW505,LAW505,Law,5th Semester,Intellectual Property Law,Intermediate,basics analysis,theory practical problem solving,60,45,,law sem5,Intellectual Property Law for Law (5th Semester),3
+LAW506,LAW506,Law,5th Semester,Taxation Law,Intermediate,basics analysis,theory practical problem solving,60,47,,law sem5,Taxation Law for Law (5th Semester),3
+LAW507,LAW507,Law,5th Semester,Labor & Employment Law,Intermediate,basics analysis,theory practical problem solving,60,49,,law sem5,Labor & Employment Law for Law (5th Semester),3
+LAW508,LAW508,Law,5th Semester,Environmental Law,Intermediate,basics analysis,theory practical problem solving,60,36,,law sem5,Environmental Law for Law (5th Semester),4
+LAW601,LAW601,Law,6th Semester,Cyber & Tech Law,Advanced,basics analysis,theory practical problem solving,60,37,LAW501,law sem6,Cyber & Tech Law for Law (6th Semester),3
+LAW602,LAW602,Law,6th Semester,Banking & Finance Law,Advanced,basics analysis,theory practical problem solving,60,39,LAW502,law sem6,Banking & Finance Law for Law (6th Semester),3
+LAW603,LAW603,Law,6th Semester,Arbitration & ADR,Advanced,basics analysis,theory practical problem solving,60,41,,law sem6,Arbitration & ADR for Law (6th Semester),3
+LAW604,LAW604,Law,6th Semester,Competition Law,Advanced,basics analysis,theory practical problem solving,60,43,,law sem6,Competition Law for Law (6th Semester),3
+LAW605,LAW605,Law,6th Semester,Maritime Law,Advanced,basics analysis,theory practical problem solving,60,45,,law sem6,Maritime Law for Law (6th Semester),3
+LAW606,LAW606,Law,6th Semester,Media & Defamation Law,Advanced,basics analysis,theory practical problem solving,60,47,,law sem6,Media & Defamation Law for Law (6th Semester),3
+LAW607,LAW607,Law,6th Semester,Refugee & Migration Law,Advanced,basics analysis,theory practical problem solving,60,49,,law sem6,Refugee & Migration Law for Law (6th Semester),3
+LAW608,LAW608,Law,6th Semester,Moot Court Practice I,Advanced,basics analysis,theory practical problem solving,60,36,,law sem6,Moot Court Practice I for Law (6th Semester),4
+LAW701,LAW701,Law,7th Semester,International Trade Law,Advanced,basics analysis,theory practical problem solving,60,37,LAW601,law sem7,International Trade Law for Law (7th Semester),3
+LAW702,LAW702,Law,7th Semester,Consumer Protection Law,Advanced,basics analysis,theory practical problem solving,60,39,LAW602,law sem7,Consumer Protection Law for Law (7th Semester),3
+LAW703,LAW703,Law,7th Semester,Medical Jurisprudence,Advanced,basics analysis,theory practical problem solving,60,41,,law sem7,Medical Jurisprudence for Law (7th Semester),3
+LAW704,LAW704,Law,7th Semester,Energy & Mining Law,Advanced,basics analysis,theory practical problem solving,60,43,,law sem7,Energy & Mining Law for Law (7th Semester),3
+LAW705,LAW705,Law,7th Semester,Insurance Law,Advanced,basics analysis,theory practical problem solving,60,45,,law sem7,Insurance Law for Law (7th Semester),3
+LAW706,LAW706,Law,7th Semester,Election Law,Advanced,basics analysis,theory practical problem solving,60,47,,law sem7,Election Law for Law (7th Semester),3
+LAW707,LAW707,Law,7th Semester,Forensic Evidence,Advanced,basics analysis,theory practical problem solving,60,49,,law sem7,Forensic Evidence for Law (7th Semester),3
+LAW708,LAW708,Law,7th Semester,Legal Ethics & Conduct,Advanced,basics analysis,theory practical problem solving,60,36,,law sem7,Legal Ethics & Conduct for Law (7th Semester),4
+LAW801,LAW801,Law,8th Semester,Mergers & Acquisitions Law,Advanced,basics analysis,theory practical problem solving,60,37,LAW701,law sem8,Mergers & Acquisitions Law for Law (8th Semester),3
+LAW802,LAW802,Law,8th Semester,Data Privacy Law,Advanced,basics analysis,theory practical problem solving,60,39,LAW702,law sem8,Data Privacy Law for Law (8th Semester),3
+LAW803,LAW803,Law,8th Semester,Moot Court Practice II,Advanced,basics analysis,theory practical problem solving,60,41,,law sem8,Moot Court Practice II for Law (8th Semester),3
+LAW804,LAW804,Law,8th Semester,Clinical Legal Aid,Advanced,basics analysis,theory practical problem solving,60,43,,law sem8,Clinical Legal Aid for Law (8th Semester),3
+LAW805,LAW805,Law,8th Semester,Drafting Pleadings,Advanced,basics analysis,theory practical problem solving,60,45,,law sem8,Drafting Pleadings for Law (8th Semester),3
+LAW806,LAW806,Law,8th Semester,Conveyancing Practice,Advanced,basics analysis,theory practical problem solving,60,47,,law sem8,Conveyancing Practice for Law (8th Semester),3
+LAW807,LAW807,Law,8th Semester,Research Thesis I,Advanced,basics analysis,theory practical problem solving,60,49,,law sem8,Research Thesis I for Law (8th Semester),3
+LAW808,LAW808,Law,8th Semester,Research Thesis II,Advanced,basics analysis,theory practical problem solving,60,36,,law sem8,Research Thesis II for Law (8th Semester),4
+PSY101,PSY101,Psychology,1st Semester,Introduction to Psychology,Beginner,basics analysis,theory practical problem solving,60,37,,psy sem1,Introduction to Psychology for Psychology (1st Semester),3
+PSY102,PSY102,Psychology,1st Semester,History of Psychology,Beginner,basics analysis,theory practical problem solving,60,39,,psy sem1,History of Psychology for Psychology (1st Semester),3
+PSY103,PSY103,Psychology,1st Semester,Biology for Psychologists,Beginner,basics analysis,theory practical problem solving,60,41,,psy sem1,Biology for Psychologists for Psychology (1st Semester),3
+PSY104,PSY104,Psychology,1st Semester,Sociology Basics,Beginner,basics analysis,theory practical problem solving,60,43,,psy sem1,Sociology Basics for Psychology (1st Semester),3
+PSY105,PSY105,Psychology,1st Semester,English Composition,Beginner,basics analysis,theory practical problem solving,60,45,,psy sem1,English Composition for Psychology (1st Semester),3
+PSY106,PSY106,Psychology,1st Semester,Computer Applications,Beginner,basics analysis,theory practical problem solving,60,47,,psy sem1,Computer Applications for Psychology (1st Semester),3
+PSY107,PSY107,Psychology,1st Semester,Ethics in Social Science,Beginner,basics analysis,theory practical problem solving,60,49,,psy sem1,Ethics in Social Science for Psychology (1st Semester),3
+PSY108,PSY108,Psychology,1st Semester,Critical Thinking,Beginner,basics analysis,theory practical problem solving,60,36,,psy sem1,Critical Thinking for Psychology (1st Semester),4
+PSY201,PSY201,Psychology,2nd Semester,Cognitive Psychology,Beginner,basics analysis,theory practical problem solving,60,37,PSY101,psy sem2,Cognitive Psychology for Psychology (2nd Semester),3
+PSY202,PSY202,Psychology,2nd Semester,Developmental Psychology I,Beginner,basics analysis,theory practical problem solving,60,39,PSY102,psy sem2,Developmental Psychology I for Psychology (2nd Semester),3
+PSY203,PSY203,Psychology,2nd Semester,Social Psychology I,Beginner,basics analysis,theory practical problem solving,60,41,,psy sem2,Social Psychology I for Psychology (2nd Semester),3
+PSY204,PSY204,Psychology,2nd Semester,Research Methods I,Beginner,basics analysis,theory practical problem solving,60,43,,psy sem2,Research Methods I for Psychology (2nd Semester),3
+PSY205,PSY205,Psychology,2nd Semester,Personality Theories,Beginner,basics analysis,theory practical problem solving,60,45,,psy sem2,Personality Theories for Psychology (2nd Semester),3
+PSY206,PSY206,Psychology,2nd Semester,Experimental Psychology,Beginner,basics analysis,theory practical problem solving,60,47,,psy sem2,Experimental Psychology for Psychology (2nd Semester),3
+PSY207,PSY207,Psychology,2nd Semester,Statistics in Psychology I,Beginner,basics analysis,theory practical problem solving,60,49,,psy sem2,Statistics in Psychology I for Psychology (2nd Semester),3
+PSY208,PSY208,Psychology,2nd Semester,Educational Psychology,Beginner,basics analysis,theory practical problem solving,60,36,,psy sem2,Educational Psychology for Psychology (2nd Semester),4
+PSY301,PSY301,Psychology,3rd Semester,Developmental Psychology II,Intermediate,basics analysis,theory practical problem solving,60,37,PSY201,psy sem3,Developmental Psychology II for Psychology (3rd Semester),3
+PSY302,PSY302,Psychology,3rd Semester,Social Psychology II,Intermediate,basics analysis,theory practical problem solving,60,39,PSY202,psy sem3,Social Psychology II for Psychology (3rd Semester),3
+PSY303,PSY303,Psychology,3rd Semester,Research Methods II,Intermediate,basics analysis,theory practical problem solving,60,41,,psy sem3,Research Methods II for Psychology (3rd Semester),3
+PSY304,PSY304,Psychology,3rd Semester,Statistics in Psychology II,Intermediate,basics analysis,theory practical problem solving,60,43,,psy sem3,Statistics in Psychology II for Psychology (3rd Semester),3
+PSY305,PSY305,Psychology,3rd Semester,Abnormal Psychology I,Intermediate,basics analysis,theory practical problem solving,60,45,,psy sem3,Abnormal Psychology I for Psychology (3rd Semester),3
+PSY306,PSY306,Psychology,3rd Semester,Psychological Assessment I,Intermediate,basics analysis,theory practical problem solving,60,47,,psy sem3,Psychological Assessment I for Psychology (3rd Semester),3
+PSY307,PSY307,Psychology,3rd Semester,Neuropsychology,Intermediate,basics analysis,theory practical problem solving,60,49,,psy sem3,Neuropsychology for Psychology (3rd Semester),3
+PSY308,PSY308,Psychology,3rd Semester,Health Psychology,Intermediate,basics analysis,theory practical problem solving,60,36,,psy sem3,Health Psychology for Psychology (3rd Semester),4
+PSY401,PSY401,Psychology,4th Semester,Abnormal Psychology II,Intermediate,basics analysis,theory practical problem solving,60,37,PSY301,psy sem4,Abnormal Psychology II for Psychology (4th Semester),3
+PSY402,PSY402,Psychology,4th Semester,Psychological Assessment II,Intermediate,basics analysis,theory practical problem solving,60,39,PSY302,psy sem4,Psychological Assessment II for Psychology (4th Semester),3
+PSY403,PSY403,Psychology,4th Semester,Clinical Psychology,Intermediate,basics analysis,theory practical problem solving,60,41,,psy sem4,Clinical Psychology for Psychology (4th Semester),3
+PSY404,PSY404,Psychology,4th Semester,Counseling Skills,Intermediate,basics analysis,theory practical problem solving,60,43,,psy sem4,Counseling Skills for Psychology (4th Semester),3
+PSY405,PSY405,Psychology,4th Semester,Organizational Psychology,Intermediate,basics analysis,theory practical problem solving,60,45,,psy sem4,Organizational Psychology for Psychology (4th Semester),3
+PSY406,PSY406,Psychology,4th Semester,Positive Psychology,Intermediate,basics analysis,theory practical problem solving,60,47,,psy sem4,Positive Psychology for Psychology (4th Semester),3
+PSY407,PSY407,Psychology,4th Semester,Environmental Psychology,Intermediate,basics analysis,theory practical problem solving,60,49,,psy sem4,Environmental Psychology for Psychology (4th Semester),3
+PSY408,PSY408,Psychology,4th Semester,Cross-Cultural Psych,Intermediate,basics analysis,theory practical problem solving,60,36,,psy sem4,Cross-Cultural Psych for Psychology (4th Semester),4
+PSY501,PSY501,Psychology,5th Semester,Behavioral Neuroscience,Intermediate,basics analysis,theory practical problem solving,60,37,PSY401,psy sem5,Behavioral Neuroscience for Psychology (5th Semester),3
+PSY502,PSY502,Psychology,5th Semester,Forensic Psychology,Intermediate,basics analysis,theory practical problem solving,60,39,PSY402,psy sem5,Forensic Psychology for Psychology (5th Semester),3
+PSY503,PSY503,Psychology,5th Semester,Sports Psychology,Intermediate,basics analysis,theory practical problem solving,60,41,,psy sem5,Sports Psychology for Psychology (5th Semester),3
+PSY504,PSY504,Psychology,5th Semester,Psychopharmacology,Intermediate,basics analysis,theory practical problem solving,60,43,,psy sem5,Psychopharmacology for Psychology (5th Semester),3
+PSY505,PSY505,Psychology,5th Semester,Industrial Psychology,Intermediate,basics analysis,theory practical problem solving,60,45,,psy sem5,Industrial Psychology for Psychology (5th Semester),3
+PSY506,PSY506,Psychology,5th Semester,Consumer Psychology,Intermediate,basics analysis,theory practical problem solving,60,47,,psy sem5,Consumer Psychology for Psychology (5th Semester),3
+PSY507,PSY507,Psychology,5th Semester,Gender Psychology,Intermediate,basics analysis,theory practical problem solving,60,49,,psy sem5,Gender Psychology for Psychology (5th Semester),3
+PSY508,PSY508,Psychology,5th Semester,Child Psychopathology,Intermediate,basics analysis,theory practical problem solving,60,36,,psy sem5,Child Psychopathology for Psychology (5th Semester),4
+PSY601,PSY601,Psychology,6th Semester,Family & Marriage Therapy,Advanced,basics analysis,theory practical problem solving,60,37,PSY501,psy sem6,Family & Marriage Therapy for Psychology (6th Semester),3
+PSY602,PSY602,Psychology,6th Semester,CBT Foundations,Advanced,basics analysis,theory practical problem solving,60,39,PSY502,psy sem6,CBT Foundations for Psychology (6th Semester),3
+PSY603,PSY603,Psychology,6th Semester,Trauma & Crisis Psych,Advanced,basics analysis,theory practical problem solving,60,41,,psy sem6,Trauma & Crisis Psych for Psychology (6th Semester),3
+PSY604,PSY604,Psychology,6th Semester,Addiction Studies,Advanced,basics analysis,theory practical problem solving,60,43,,psy sem6,Addiction Studies for Psychology (6th Semester),3
+PSY605,PSY605,Psychology,6th Semester,Psychometrics,Advanced,basics analysis,theory practical problem solving,60,45,,psy sem6,Psychometrics for Psychology (6th Semester),3
+PSY606,PSY606,Psychology,6th Semester,Qualitative Research,Advanced,basics analysis,theory practical problem solving,60,47,,psy sem6,Qualitative Research for Psychology (6th Semester),3
+PSY607,PSY607,Psychology,6th Semester,Community Psychology,Advanced,basics analysis,theory practical problem solving,60,49,,psy sem6,Community Psychology for Psychology (6th Semester),3
+PSY608,PSY608,Psychology,6th Semester,Aging & Gerontology,Advanced,basics analysis,theory practical problem solving,60,36,,psy sem6,Aging & Gerontology for Psychology (6th Semester),4
+PSY701,PSY701,Psychology,7th Semester,Sleep & Dream Studies,Advanced,basics analysis,theory practical problem solving,60,37,PSY601,psy sem7,Sleep & Dream Studies for Psychology (7th Semester),3
+PSY702,PSY702,Psychology,7th Semester,Applied Behavior Analysis,Advanced,basics analysis,theory practical problem solving,60,39,PSY602,psy sem7,Applied Behavior Analysis for Psychology (7th Semester),3
+PSY703,PSY703,Psychology,7th Semester,Rehabilitation Psych,Advanced,basics analysis,theory practical problem solving,60,41,,psy sem7,Rehabilitation Psych for Psychology (7th Semester),3
+PSY704,PSY704,Psychology,7th Semester,Media Psychology,Advanced,basics analysis,theory practical problem solving,60,43,,psy sem7,Media Psychology for Psychology (7th Semester),3
+PSY705,PSY705,Psychology,7th Semester,Clinical Practicum I,Advanced,basics analysis,theory practical problem solving,60,45,,psy sem7,Clinical Practicum I for Psychology (7th Semester),3
+PSY706,PSY706,Psychology,7th Semester,Clinical Practicum II,Advanced,basics analysis,theory practical problem solving,60,47,,psy sem7,Clinical Practicum II for Psychology (7th Semester),3
+PSY707,PSY707,Psychology,7th Semester,Group Therapy,Advanced,basics analysis,theory practical problem solving,60,49,,psy sem7,Group Therapy for Psychology (7th Semester),3
+PSY708,PSY708,Psychology,7th Semester,School Counseling,Advanced,basics analysis,theory practical problem solving,60,36,,psy sem7,School Counseling for Psychology (7th Semester),4
+PSY801,PSY801,Psychology,8th Semester,Neuroimaging Basics,Advanced,basics analysis,theory practical problem solving,60,37,PSY701,psy sem8,Neuroimaging Basics for Psychology (8th Semester),3
+PSY802,PSY802,Psychology,8th Semester,Mental Health Policy,Advanced,basics analysis,theory practical problem solving,60,39,PSY702,psy sem8,Mental Health Policy for Psychology (8th Semester),3
+PSY803,PSY803,Psychology,8th Semester,Thesis / Research I,Advanced,basics analysis,theory practical problem solving,60,41,,psy sem8,Thesis / Research I for Psychology (8th Semester),3
+PSY804,PSY804,Psychology,8th Semester,Thesis / Research II,Advanced,basics analysis,theory practical problem solving,60,43,,psy sem8,Thesis / Research II for Psychology (8th Semester),3
+PSY805,PSY805,Psychology,8th Semester,Career Counseling,Advanced,basics analysis,theory practical problem solving,60,45,,psy sem8,Career Counseling for Psychology (8th Semester),3
+PSY806,PSY806,Psychology,8th Semester,Stress Management,Advanced,basics analysis,theory practical problem solving,60,47,,psy sem8,Stress Management for Psychology (8th Semester),3
+PSY807,PSY807,Psychology,8th Semester,Telepsychology,Advanced,basics analysis,theory practical problem solving,60,49,,psy sem8,Telepsychology for Psychology (8th Semester),3
+PSY808,PSY808,Psychology,8th Semester,Professional Seminar,Advanced,basics analysis,theory practical problem solving,60,36,,psy sem8,Professional Seminar for Psychology (8th Semester),4
+ARCH101,ARCH101,Architecture,1st Semester,Design Studio I,Beginner,basics analysis,theory practical problem solving,60,37,,arch sem1,Design Studio I for Architecture (1st Semester),3
+ARCH102,ARCH102,Architecture,1st Semester,Architectural Drawing I,Beginner,basics analysis,theory practical problem solving,60,39,,arch sem1,Architectural Drawing I for Architecture (1st Semester),3
+ARCH103,ARCH103,Architecture,1st Semester,History of Architecture I,Beginner,basics analysis,theory practical problem solving,60,41,,arch sem1,History of Architecture I for Architecture (1st Semester),3
+ARCH104,ARCH104,Architecture,1st Semester,Basic Design & Form,Beginner,basics analysis,theory practical problem solving,60,43,,arch sem1,Basic Design & Form for Architecture (1st Semester),3
+ARCH105,ARCH105,Architecture,1st Semester,Visual Arts & Sketching,Beginner,basics analysis,theory practical problem solving,60,45,,arch sem1,Visual Arts & Sketching for Architecture (1st Semester),3
+ARCH106,ARCH106,Architecture,1st Semester,Building Materials I,Beginner,basics analysis,theory practical problem solving,60,47,,arch sem1,Building Materials I for Architecture (1st Semester),3
+ARCH107,ARCH107,Architecture,1st Semester,Mathematics for Arch,Beginner,basics analysis,theory practical problem solving,60,49,,arch sem1,Mathematics for Arch for Architecture (1st Semester),3
+ARCH108,ARCH108,Architecture,1st Semester,English Composition,Beginner,basics analysis,theory practical problem solving,60,36,,arch sem1,English Composition for Architecture (1st Semester),4
+ARCH201,ARCH201,Architecture,2nd Semester,Design Studio II,Beginner,basics analysis,theory practical problem solving,60,37,ARCH101,arch sem2,Design Studio II for Architecture (2nd Semester),3
+ARCH202,ARCH202,Architecture,2nd Semester,Architectural Drawing II,Beginner,basics analysis,theory practical problem solving,60,39,ARCH102,arch sem2,Architectural Drawing II for Architecture (2nd Semester),3
+ARCH203,ARCH203,Architecture,2nd Semester,History of Architecture II,Beginner,basics analysis,theory practical problem solving,60,41,,arch sem2,History of Architecture II for Architecture (2nd Semester),3
+ARCH204,ARCH204,Architecture,2nd Semester,Model Making,Beginner,basics analysis,theory practical problem solving,60,43,,arch sem2,Model Making for Architecture (2nd Semester),3
+ARCH205,ARCH205,Architecture,2nd Semester,Building Materials II,Beginner,basics analysis,theory practical problem solving,60,45,,arch sem2,Building Materials II for Architecture (2nd Semester),3
+ARCH206,ARCH206,Architecture,2nd Semester,Statics for Architects,Beginner,basics analysis,theory practical problem solving,60,47,,arch sem2,Statics for Architects for Architecture (2nd Semester),3
+ARCH207,ARCH207,Architecture,2nd Semester,Digital Drafting (CAD),Beginner,basics analysis,theory practical problem solving,60,49,,arch sem2,Digital Drafting (CAD) for Architecture (2nd Semester),3
+ARCH208,ARCH208,Architecture,2nd Semester,Environmental Studies,Beginner,basics analysis,theory practical problem solving,60,36,,arch sem2,Environmental Studies for Architecture (2nd Semester),4
+ARCH301,ARCH301,Architecture,3rd Semester,Design Studio III,Intermediate,basics analysis,theory practical problem solving,60,37,ARCH201,arch sem3,Design Studio III for Architecture (3rd Semester),3
+ARCH302,ARCH302,Architecture,3rd Semester,Building Construction I,Intermediate,basics analysis,theory practical problem solving,60,39,ARCH202,arch sem3,Building Construction I for Architecture (3rd Semester),3
+ARCH303,ARCH303,Architecture,3rd Semester,Structures I,Intermediate,basics analysis,theory practical problem solving,60,41,,arch sem3,Structures I for Architecture (3rd Semester),3
+ARCH304,ARCH304,Architecture,3rd Semester,History of Arch III,Intermediate,basics analysis,theory practical problem solving,60,43,,arch sem3,History of Arch III for Architecture (3rd Semester),3
+ARCH305,ARCH305,Architecture,3rd Semester,Climate & Architecture,Intermediate,basics analysis,theory practical problem solving,60,45,,arch sem3,Climate & Architecture for Architecture (3rd Semester),3
+ARCH306,ARCH306,Architecture,3rd Semester,Surveying & Leveling,Intermediate,basics analysis,theory practical problem solving,60,47,,arch sem3,Surveying & Leveling for Architecture (3rd Semester),3
+ARCH307,ARCH307,Architecture,3rd Semester,3D Modeling Basics,Intermediate,basics analysis,theory practical problem solving,60,49,,arch sem3,3D Modeling Basics for Architecture (3rd Semester),3
+ARCH308,ARCH308,Architecture,3rd Semester,Landscape Design I,Intermediate,basics analysis,theory practical problem solving,60,36,,arch sem3,Landscape Design I for Architecture (3rd Semester),4
+ARCH401,ARCH401,Architecture,4th Semester,Design Studio IV,Intermediate,basics analysis,theory practical problem solving,60,37,ARCH301,arch sem4,Design Studio IV for Architecture (4th Semester),3
+ARCH402,ARCH402,Architecture,4th Semester,Building Construction II,Intermediate,basics analysis,theory practical problem solving,60,39,ARCH302,arch sem4,Building Construction II for Architecture (4th Semester),3
+ARCH403,ARCH403,Architecture,4th Semester,Structures II,Intermediate,basics analysis,theory practical problem solving,60,41,,arch sem4,Structures II for Architecture (4th Semester),3
+ARCH404,ARCH404,Architecture,4th Semester,Urban Design I,Intermediate,basics analysis,theory practical problem solving,60,43,,arch sem4,Urban Design I for Architecture (4th Semester),3
+ARCH405,ARCH405,Architecture,4th Semester,Acoustics & Lighting,Intermediate,basics analysis,theory practical problem solving,60,45,,arch sem4,Acoustics & Lighting for Architecture (4th Semester),3
+ARCH406,ARCH406,Architecture,4th Semester,Plumbing & Water Supply,Intermediate,basics analysis,theory practical problem solving,60,47,,arch sem4,Plumbing & Water Supply for Architecture (4th Semester),3
+ARCH407,ARCH407,Architecture,4th Semester,BIM Fundamentals,Intermediate,basics analysis,theory practical problem solving,60,49,,arch sem4,BIM Fundamentals for Architecture (4th Semester),3
+ARCH408,ARCH408,Architecture,4th Semester,Interior Architecture,Intermediate,basics analysis,theory practical problem solving,60,36,,arch sem4,Interior Architecture for Architecture (4th Semester),4
+ARCH501,ARCH501,Architecture,5th Semester,Design Studio V,Intermediate,basics analysis,theory practical problem solving,60,37,ARCH401,arch sem5,Design Studio V for Architecture (5th Semester),3
+ARCH502,ARCH502,Architecture,5th Semester,Building Construction III,Intermediate,basics analysis,theory practical problem solving,60,39,ARCH402,arch sem5,Building Construction III for Architecture (5th Semester),3
+ARCH503,ARCH503,Architecture,5th Semester,Structures III,Intermediate,basics analysis,theory practical problem solving,60,41,,arch sem5,Structures III for Architecture (5th Semester),3
+ARCH504,ARCH504,Architecture,5th Semester,Urban Design II,Intermediate,basics analysis,theory practical problem solving,60,43,,arch sem5,Urban Design II for Architecture (5th Semester),3
+ARCH505,ARCH505,Architecture,5th Semester,HVAC & Mechanical Sys,Intermediate,basics analysis,theory practical problem solving,60,45,,arch sem5,HVAC & Mechanical Sys for Architecture (5th Semester),3
+ARCH506,ARCH506,Architecture,5th Semester,Electrical Services,Intermediate,basics analysis,theory practical problem solving,60,47,,arch sem5,Electrical Services for Architecture (5th Semester),3
+ARCH507,ARCH507,Architecture,5th Semester,Sustainable Design,Intermediate,basics analysis,theory practical problem solving,60,49,,arch sem5,Sustainable Design for Architecture (5th Semester),3
+ARCH508,ARCH508,Architecture,5th Semester,Working Drawings,Intermediate,basics analysis,theory practical problem solving,60,36,,arch sem5,Working Drawings for Architecture (5th Semester),4
+ARCH601,ARCH601,Architecture,6th Semester,Design Studio VI,Advanced,basics analysis,theory practical problem solving,60,37,ARCH501,arch sem6,Design Studio VI for Architecture (6th Semester),3
+ARCH602,ARCH602,Architecture,6th Semester,Landscape Design II,Advanced,basics analysis,theory practical problem solving,60,39,ARCH502,arch sem6,Landscape Design II for Architecture (6th Semester),3
+ARCH603,ARCH603,Architecture,6th Semester,Heritage Conservation,Advanced,basics analysis,theory practical problem solving,60,41,,arch sem6,Heritage Conservation for Architecture (6th Semester),3
+ARCH604,ARCH604,Architecture,6th Semester,Housing & Settlements,Advanced,basics analysis,theory practical problem solving,60,43,,arch sem6,Housing & Settlements for Architecture (6th Semester),3
+ARCH605,ARCH605,Architecture,6th Semester,Quantity Surveying,Advanced,basics analysis,theory practical problem solving,60,45,,arch sem6,Quantity Surveying for Architecture (6th Semester),3
+ARCH606,ARCH606,Architecture,6th Semester,Building Codes & Bylaws,Advanced,basics analysis,theory practical problem solving,60,47,,arch sem6,Building Codes & Bylaws for Architecture (6th Semester),3
+ARCH607,ARCH607,Architecture,6th Semester,Parametric Design,Advanced,basics analysis,theory practical problem solving,60,49,,arch sem6,Parametric Design for Architecture (6th Semester),3
+ARCH608,ARCH608,Architecture,6th Semester,Research Methods,Advanced,basics analysis,theory practical problem solving,60,36,,arch sem6,Research Methods for Architecture (6th Semester),4
+ARCH701,ARCH701,Architecture,7th Semester,Design Studio VII,Advanced,basics analysis,theory practical problem solving,60,37,ARCH601,arch sem7,Design Studio VII for Architecture (7th Semester),3
+ARCH702,ARCH702,Architecture,7th Semester,Urban Planning,Advanced,basics analysis,theory practical problem solving,60,39,ARCH602,arch sem7,Urban Planning for Architecture (7th Semester),3
+ARCH703,ARCH703,Architecture,7th Semester,Adaptive Reuse,Advanced,basics analysis,theory practical problem solving,60,41,,arch sem7,Adaptive Reuse for Architecture (7th Semester),3
+ARCH704,ARCH704,Architecture,7th Semester,Energy Efficient Buildings,Advanced,basics analysis,theory practical problem solving,60,43,,arch sem7,Energy Efficient Buildings for Architecture (7th Semester),3
+ARCH705,ARCH705,Architecture,7th Semester,Construction Management,Advanced,basics analysis,theory practical problem solving,60,45,,arch sem7,Construction Management for Architecture (7th Semester),3
+ARCH706,ARCH706,Architecture,7th Semester,Specifications & Contracts,Advanced,basics analysis,theory practical problem solving,60,47,,arch sem7,Specifications & Contracts for Architecture (7th Semester),3
+ARCH707,ARCH707,Architecture,7th Semester,Smart Cities,Advanced,basics analysis,theory practical problem solving,60,49,,arch sem7,Smart Cities for Architecture (7th Semester),3
+ARCH708,ARCH708,Architecture,7th Semester,Architectural Criticism,Advanced,basics analysis,theory practical problem solving,60,36,,arch sem7,Architectural Criticism for Architecture (7th Semester),4
+ARCH801,ARCH801,Architecture,8th Semester,Architectural Thesis I,Advanced,basics analysis,theory practical problem solving,60,37,ARCH701,arch sem8,Architectural Thesis I for Architecture (8th Semester),3
+ARCH802,ARCH802,Architecture,8th Semester,Architectural Thesis II,Advanced,basics analysis,theory practical problem solving,60,39,ARCH702,arch sem8,Architectural Thesis II for Architecture (8th Semester),3
+ARCH803,ARCH803,Architecture,8th Semester,Professional Practice,Advanced,basics analysis,theory practical problem solving,60,41,,arch sem8,Professional Practice for Architecture (8th Semester),3
+ARCH804,ARCH804,Architecture,8th Semester,Real Estate Dev,Advanced,basics analysis,theory practical problem solving,60,43,,arch sem8,Real Estate Dev for Architecture (8th Semester),3
+ARCH805,ARCH805,Architecture,8th Semester,Project Feasibility,Advanced,basics analysis,theory practical problem solving,60,45,,arch sem8,Project Feasibility for Architecture (8th Semester),3
+ARCH806,ARCH806,Architecture,8th Semester,Disaster Resilient Design,Advanced,basics analysis,theory practical problem solving,60,47,,arch sem8,Disaster Resilient Design for Architecture (8th Semester),3
+ARCH807,ARCH807,Architecture,8th Semester,Exhibition & Portfolio,Advanced,basics analysis,theory practical problem solving,60,49,,arch sem8,Exhibition & Portfolio for Architecture (8th Semester),3
+ARCH808,ARCH808,Architecture,8th Semester,Ethics in Architecture,Advanced,basics analysis,theory practical problem solving,60,36,,arch sem8,Ethics in Architecture for Architecture (8th Semester),4
