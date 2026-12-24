@@ -1,2 +1,7 @@
+.venv/
+__pycache__/
+chroma_db/
+*.db
 *.db-wal
 *.db-shm
+.env
