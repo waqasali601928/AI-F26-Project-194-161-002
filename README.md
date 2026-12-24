@@ -14,3 +14,26 @@ python -m venv .venv
 pip install -r requirements.txt
 python generate_catalog.py
 streamlit run src/app.py
+
+## How to Run
+
+**Important:** all required libraries must be downloaded and installed before running the project.
+
+Run these commands in PowerShell, inside the project folder:
+
+```powershell
+# 1. Create a virtual environment
+python -m venv .venv
+
+# 2. Activate it
+.\.venv\Scripts\Activate.ps1
+
+# 3. Install all required libraries (needs internet)
+pip install -r requirements.txt
+
+# 4. Generate the catalog
+python generate_catalog.py
+
+# 5. Start the app
+streamlit run src/app.py
+```
