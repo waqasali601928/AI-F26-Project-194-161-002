@@ -4,8 +4,8 @@ AI Course Recommendation & Skill Gap Agent for university students.
 
 ## Team Members
 - Muhammad Waqas (`24014119-194`) — Branch: `muhammad-194`
-- Member `002`
-- Member `161`
+- Member(`24814119-002`) — Branch: `ahmad-002`
+- Member(`24014119-161`) — Branch: `muhammad-161`
 
 ## Setup & Run (Windows PowerShell)
 ```powershell
